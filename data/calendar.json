@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "events": [
   {
    "series": "opec",
@@ -16,6 +16,23 @@
    "source": "EIA",
    "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
    "at": "2026-12-02T15:30:00Z"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2026-12-03T15:30:00Z"
+  },
+  {
+   "series": "usjobs",
+   "title": "US Jobs Report (Non-Farm Payrolls)",
+   "why": "Hiring and wage growth steer where US rates go next, which moves the dollar and the outlook for fuel demand",
+   "source": "US Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "at": "2026-12-04T13:30:00Z",
+   "note": "November data"
   },
   {
    "series": "cncpi",
@@ -52,6 +69,14 @@
    "note": "November data"
   },
   {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2026-12-10T15:30:00Z"
+  },
+  {
    "series": "cnact",
    "title": "China Industrial Output and Activity",
    "why": "Factory output and investment show how much steel, copper and energy China is likely to need",
@@ -78,6 +103,22 @@
    "note": "Two-day meeting, 16–17 Dec, followed by a press conference"
   },
   {
+   "series": "boe",
+   "title": "Bank of England Decision",
+   "why": "Sets UK interest rates, which moves sterling and matters for London's oil and gas trading hub",
+   "source": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "at": "2026-12-17T12:00:00Z"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2026-12-17T15:30:00Z"
+  },
+  {
    "series": "boj",
    "title": "Bank of Japan Decision",
    "why": "Moves the yen, and Japan is one of the largest buyers of LNG and crude",
@@ -96,12 +137,38 @@
    "note": "November data"
   },
   {
+   "series": "uspce",
+   "title": "US PCE Inflation",
+   "why": "The Fed's preferred inflation measure, so it feeds straight into rate expectations and the dollar",
+   "source": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/schedule",
+   "at": "2026-12-23T13:30:00Z",
+   "note": "November data"
+  },
+  {
+   "series": "usgdp",
+   "title": "US GDP",
+   "why": "Shows how fast the world's largest oil consumer is growing, and hence how strong fuel demand is likely to be",
+   "source": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/schedule",
+   "at": "2026-12-23T13:30:00Z",
+   "note": "Third estimate, Q3 2026"
+  },
+  {
    "series": "eia",
    "title": "US Weekly Oil Stocks",
    "why": "Shows whether US crude, petrol and diesel stocks built or drew last week, which often moves oil prices on the day",
    "source": "EIA",
    "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
    "at": "2026-12-23T15:30:00Z"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2026-12-24T15:30:00Z"
   },
   {
    "series": "eia",
@@ -121,12 +188,37 @@
    "note": "December data"
   },
   {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2026-12-31T15:30:00Z"
+  },
+  {
    "series": "eia",
    "title": "US Weekly Oil Stocks",
    "why": "Shows whether US crude, petrol and diesel stocks built or drew last week, which often moves oil prices on the day",
    "source": "EIA",
    "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
    "at": "2027-01-06T15:30:00Z"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2027-01-07T15:30:00Z"
+  },
+  {
+   "series": "usjobs",
+   "title": "US Jobs Report (Non-Farm Payrolls)",
+   "why": "Hiring and wage growth steer where US rates go next, which moves the dollar and the outlook for fuel demand",
+   "source": "US Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "at": "2027-01-08T13:30:00Z",
+   "note": "December data"
   },
   {
    "series": "uscpi",
@@ -144,6 +236,22 @@
    "source": "EIA",
    "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
    "at": "2027-01-13T15:30:00Z"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2027-01-14T15:30:00Z"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2027-01-21T15:30:00Z"
   },
   {
    "series": "eia",
@@ -181,6 +289,32 @@
    "at": "2027-01-27T15:30:00Z"
   },
   {
+   "series": "uspce",
+   "title": "US PCE Inflation",
+   "why": "The Fed's preferred inflation measure, so it feeds straight into rate expectations and the dollar",
+   "source": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/schedule",
+   "at": "2027-01-28T13:30:00Z",
+   "note": "December data"
+  },
+  {
+   "series": "usgdp",
+   "title": "US GDP",
+   "why": "Shows how fast the world's largest oil consumer is growing, and hence how strong fuel demand is likely to be",
+   "source": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/schedule",
+   "at": "2027-01-28T13:30:00Z",
+   "note": "First estimate, Q4 2026"
+  },
+  {
+   "series": "ngstor",
+   "title": "US Weekly Gas Storage",
+   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
+   "source": "EIA",
+   "url": "https://ir.eia.gov/ngs/schedule.html",
+   "at": "2027-01-28T15:30:00Z"
+  },
+  {
    "series": "mas",
    "title": "MAS Monetary Policy Statement",
    "why": "Sets the path of the Singapore dollar, which affects what Singapore pays for imported energy",
@@ -189,6 +323,14 @@
    "date": "2027-01-29",
    "by": true,
    "note": "Published no later than 29 Jan"
+  },
+  {
+   "series": "boe",
+   "title": "Bank of England Decision",
+   "why": "Sets UK interest rates, which moves sterling and matters for London's oil and gas trading hub",
+   "source": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "at": "2027-02-04T12:00:00Z"
   }
  ]
 }
