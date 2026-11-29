@@ -34,20 +34,25 @@
       "dates": "2023–2024"
     },
     {
-      "qualification": "Bachelor of Business (Honours)",
-      "school": "Nanyang Technological University. Banking & Finance, International Trade specialisation",
+      "qualification": "BBus (Hons), Banking & Finance (International Trade specialisation)",
+      "school": "Nanyang Technological University",
       "dates": "2019–2022"
     }
   ],
   "teaching": [
     {
       "organisation": "Nanyang Technological University",
-      "role": "Teaching Assistant, HE5091 Principles of Economics",
+      "role": "HE5091 Principles of Economics",
       "dates": "2026–present"
     },
     {
-      "organisation": "Private Tutor, A-Levels",
-      "role": "H2 Economics\nH2 Management of Business",
+      "organisation": "Private Tutor",
+      "role": "H2 Economics",
+      "dates": "2025–present"
+    },
+    {
+      "organisation": "Private Tutor",
+      "role": "H2 Management of Business",
       "dates": "2020–present"
     }
   ],

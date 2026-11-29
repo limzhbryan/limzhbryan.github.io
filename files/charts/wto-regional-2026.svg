@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="Georgia, 'Times New Roman', serif" font-size="13" role="img" aria-label="WTO forecast by region">
+<rect width="760" height="230" rx="8" fill="#FBFBFA"/>
+<text x="20" y="34" font-size="19" font-weight="600" fill="#18202B">Asia is doing the heavy lifting in world trade this year</text>
+<text x="20" y="58" fill="#646B74">WTO forecast for goods trade volume growth in 2026 (%)</text>
+<rect x="20" y="72" width="12" height="12" fill="#9AA1AA"/><text x="38" y="82" fill="#646B74">Exports</text><rect x="110" y="72" width="12" height="12" fill="#1E3D63"/><text x="128" y="82" fill="#646B74">Imports</text>
+<text x="158" y="134" text-anchor="end" fill="#18202B">Asia</text>
+<rect x="170" y="104" width="470.0" height="22" fill="#9AA1AA"/><text x="648.0" y="120" fill="#18202B">9.9%</text>
+<rect x="170" y="130" width="451.0" height="22" fill="#1E3D63"/><text x="629.0" y="146" fill="#18202B">9.5%</text>
+<text x="158" y="206" text-anchor="end" fill="#18202B">North America</text>
+<rect x="170" y="176" width="270.6" height="22" fill="#9AA1AA"/><text x="448.6" y="192" fill="#18202B">5.7%</text>
+<rect x="170" y="202" width="66.5" height="22" fill="#1E3D63"/><text x="244.5" y="218" fill="#18202B">1.4%</text>
+</svg>

@@ -137,6 +137,9 @@ figcaption { font-family: var(--ui); font-size: 13.5px; color: var(--muted); }
 .job h3 { font-size: 20px; font-weight: 600; }
 .job .when { font-family: var(--ui); font-size: 14px; color: var(--muted); white-space: nowrap; padding-top: 3px; font-variant-numeric: tabular-nums; }
 .job .role { grid-column: 1 / -1; font-style: italic; color: var(--muted); }
+.job.edu h3 { grid-column: 1 / -1; }
+.job.edu .deg { font-style: italic; color: var(--muted); }
+.job.edu .when { padding-top: 2px; }
 .job ul { grid-column: 1 / -1; margin: 6px 0 0; padding-left: 20px; font-size: 17px; display: grid; gap: 3px; }
 .job ul li::marker { color: var(--accent); }
 
@@ -311,6 +314,8 @@ details.more[open] .more-rows { display: none; }
   .about-grid { grid-template-columns: 1fr; }
   .about-grid .photo-light { max-width: 160px; grid-row: 1; }
   .job { grid-template-columns: 1fr; }
+  .job.edu .when { padding-top: 0; margin-bottom: 8px; }
+  .job.edu .when:last-child { margin-bottom: 0; }
   .contact-list div { grid-template-columns: 1fr; gap: 0; }
   main { padding-block: 40px 56px; }
 }
@@ -673,9 +678,13 @@ function renderResume(r) {
   const pdf = $("resume-pdf");
   if (r.pdf && safeUrl(r.pdf)) pdf.href = r.pdf; else pdf.hidden = true;
   $("cv-experience").innerHTML = (r.experience || []).map(j => `<div class="job"><h3>${esc(j.organisation)}</h3><span class="when">${esc(j.dates)}</span><span class="role">${esc(j.role)}</span></div>`).join("");
-  $("cv-education").innerHTML = (r.education || []).map(e => `<div class="job"><h3>${esc(e.qualification)}</h3><span class="when">${esc(e.dates)}</span><span class="role">${esc(e.school)}</span></div>`).join("");
+  const eduGroups = [];
+  (r.education || []).forEach(e => { const g = eduGroups[eduGroups.length - 1]; if (g && g.school === e.school) g.items.push(e); else eduGroups.push({ school: e.school, items: [e] }); });
+  $("cv-education").innerHTML = eduGroups.map(g => `<div class="job edu"><h3>${esc(g.school)}</h3>${g.items.map(e => `<span class="deg">${esc(e.qualification)}</span><span class="when">${esc(e.dates)}</span>`).join("")}</div>`).join("");
   const teach = r.teaching || [];
-  $("cv-teaching").innerHTML = teach.map(t => `<div class="job"><h3>${esc(t.organisation)}</h3><span class="when">${esc(t.dates || "")}</span><span class="role">${String(t.role || "").split("\n").map(esc).join("<br>")}</span></div>`).join("");
+  const teachGroups = [];
+  teach.forEach(t => { const g = teachGroups[teachGroups.length - 1]; if (g && g.org === t.organisation) g.items.push(t); else teachGroups.push({ org: t.organisation, items: [t] }); });
+  $("cv-teaching").innerHTML = teachGroups.map(g => `<div class="job edu"><h3>${esc(g.org)}</h3>${g.items.map(t => `<span class="deg">${String(t.role || "").split("\n").map(esc).join("<br>")}</span><span class="when">${esc(t.dates || "")}</span>`).join("")}</div>`).join("");
   $("cv-teaching-sec").hidden = !teach.length;
   $("cv-leadership").innerHTML = (r.leadership || []).map(l => `<div class="job"><h3>${esc(l.organisation)}</h3><span class="when">${esc(l.dates)}</span><span class="role">${esc(l.role)}</span></div>`).join("");
   $("cv-skills").textContent = r.skills || "";

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 328" font-family="Georgia, 'Times New Roman', serif" font-size="13" role="img" aria-label="China now ships about as much to the US as Taiwan does">
+<rect width="760" height="328" rx="8" fill="#FBFBFA"/>
+<text x="20" y="34" font-size="19" font-weight="600" fill="#18202B">China now ships about as much to the US as Taiwan does</text>
+<text x="20" y="58" fill="#646B74">Share of US goods imports by source, January to September 2026 (%)</text>
+<text x="138" y="98" text-anchor="end" fill="#18202B">Mexico</text>
+<rect x="150" y="80" width="480.0" height="26" fill="#9AA1AA"/>
+<text x="638.0" y="98" fill="#18202B" font-weight="600">17.4%</text><text x="686.0" y="98" fill="#646B74">US$481.6bn</text>
+<text x="138" y="136" text-anchor="end" fill="#18202B">Canada</text>
+<rect x="150" y="118" width="303.4" height="26" fill="#9AA1AA"/>
+<text x="461.4" y="136" fill="#18202B" font-weight="600">11.0%</text><text x="509.4" y="136" fill="#646B74">US$304.6bn</text>
+<text x="138" y="174" text-anchor="end" fill="#18202B">Taiwan</text>
+<rect x="150" y="156" width="215.2" height="26" fill="#9AA1AA"/>
+<text x="373.2" y="174" fill="#18202B" font-weight="600">7.8%</text><text x="421.2" y="174" fill="#646B74">US$215.3bn</text>
+<text x="138" y="212" text-anchor="end" fill="#18202B">China</text>
+<rect x="150" y="194" width="215.2" height="26" fill="#1E3D63"/>
+<text x="373.2" y="212" fill="#18202B" font-weight="600">7.8%</text><text x="421.2" y="212" fill="#646B74">US$215.0bn</text>
+<text x="138" y="250" text-anchor="end" fill="#18202B">Vietnam</text>
+<rect x="150" y="232" width="204.1" height="26" fill="#9AA1AA"/>
+<text x="362.1" y="250" fill="#18202B" font-weight="600">7.4%</text><text x="410.1" y="250" fill="#646B74">US$204.8bn</text>
+<text x="138" y="288" text-anchor="end" fill="#18202B">South Korea</text>
+<rect x="150" y="270" width="129.7" height="26" fill="#9AA1AA"/>
+<text x="287.7" y="288" fill="#18202B" font-weight="600">4.7%</text><text x="335.7" y="288" fill="#646B74">US$129.2bn</text>
+</svg>
