@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 398" font-family="Georgia, 'Times New Roman', serif" font-size="13" role="img" aria-label="Timeline of trade deals">
+<rect width="760" height="398" rx="8" fill="#FBFBFA"/>
+<text x="20" y="34" font-size="19" font-weight="600" fill="#18202B">A year of trade deals without the US</text>
+<text x="20" y="58" fill="#646B74">Selected trade agreements, October 2025 to December 2026</text>
+<line x1="150" y1="86" x2="150" y2="350" stroke="#C9CDD2" stroke-width="2"/>
+<circle cx="150" cy="86" r="6" fill="#9AA1AA"/><text x="134" y="91" text-anchor="end" fill="#646B74">Oct 2025</text><text x="168" y="91" fill="#18202B">ASEAN–China FTA 3.0 signed</text>
+<circle cx="150" cy="130" r="6" fill="#9AA1AA"/><text x="134" y="135" text-anchor="end" fill="#646B74">27 Jan 2026</text><text x="168" y="135" fill="#18202B">EU–India talks concluded</text>
+<circle cx="150" cy="174" r="6" fill="#9AA1AA"/><text x="134" y="179" text-anchor="end" fill="#646B74">1 May 2026</text><text x="168" y="179" fill="#18202B">EU–Mercosur provisionally in force</text>
+<circle cx="150" cy="218" r="6" fill="#9AA1AA"/><text x="134" y="223" text-anchor="end" fill="#646B74">May 2026</text><text x="168" y="223" fill="#18202B">CPTPP talks with Costa Rica concluded</text>
+<circle cx="150" cy="262" r="6" fill="#9AA1AA"/><text x="134" y="267" text-anchor="end" fill="#646B74">14 Nov 2026</text><text x="168" y="267" fill="#18202B">ASEAN digital economy pact signed</text>
+<circle cx="150" cy="306" r="6" fill="#9AA1AA"/><text x="134" y="311" text-anchor="end" fill="#646B74">27 Nov 2026</text><text x="168" y="311" fill="#18202B">CPTPP opens talks with UAE, Indonesia, Philippines</text>
+<circle cx="150" cy="350" r="6" fill="#1E3D63"/><text x="134" y="355" text-anchor="end" fill="#646B74">1 Dec 2026</text><text x="168" y="355" fill="#18202B">ASEAN–China FTA 3.0 takes effect</text>
+</svg>

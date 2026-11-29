@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="Georgia, 'Times New Roman', serif" font-size="13" role="img" aria-label="China bought 42% fewer US soybeans in the first half of 2026">
+<rect width="760" height="250" rx="8" fill="#FBFBFA"/>
+<text x="20" y="34" font-size="19" font-weight="600" fill="#18202B">China bought 42% fewer US soybeans in the first half of 2026</text>
+<text x="20" y="58" fill="#646B74">China's soybean imports by origin, January to June, million tonnes</text>
+<rect x="20" y="74" width="12" height="12" fill="#C9CDD2"/><text x="38" y="84" fill="#646B74">2025</text>
+<rect x="100" y="74" width="12" height="12" fill="#1E3D63"/><text x="118" y="84" fill="#646B74">2026</text>
+<text x="138" y="138" text-anchor="end" fill="#18202B">Brazil</text>
+<rect x="150" y="108" width="439.9" height="22" fill="#C9CDD2"/><text x="597.9" y="124" fill="#18202B">31.9</text>
+<rect x="150" y="134" width="480.0" height="22" fill="#1E3D63"/><text x="638.0" y="150" fill="#18202B">34.8</text>
+<text x="138" y="210" text-anchor="end" fill="#18202B">United States</text>
+<rect x="150" y="180" width="223.2" height="22" fill="#C9CDD2"/><text x="381.2" y="196" fill="#18202B">16.2</text>
+<rect x="150" y="206" width="128.6" height="22" fill="#1E3D63"/><text x="286.6" y="222" fill="#18202B">9.3</text>
+</svg>

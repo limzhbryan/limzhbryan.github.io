@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="Georgia, 'Times New Roman', serif" font-size="13" role="img" aria-label="China's exports grew fastest to Southeast Asia">
+<rect width="760" height="230" rx="8" fill="#FBFBFA"/>
+<text x="20" y="34" font-size="19" font-weight="600" fill="#18202B">China's exports grew fastest to Southeast Asia</text>
+<text x="20" y="58" fill="#646B74">Growth in China's exports by destination, October 2026 vs a year earlier (%)</text>
+<text x="158" y="100" text-anchor="end" fill="#18202B">ASEAN</text><rect x="170" y="82" width="470.0" height="26" fill="#1E3D63"/><text x="648.0" y="100" fill="#18202B" font-weight="600">46.3%</text>
+<text x="158" y="138" text-anchor="end" fill="#18202B">United States</text><rect x="170" y="120" width="334.0" height="26" fill="#9AA1AA"/><text x="512.0" y="138" fill="#18202B" font-weight="600">32.9%</text>
+<text x="158" y="176" text-anchor="end" fill="#18202B">European Union</text><rect x="170" y="158" width="246.7" height="26" fill="#9AA1AA"/><text x="424.7" y="176" fill="#18202B" font-weight="600">24.3%</text>
+<text x="20" y="216" fill="#646B74" font-size="12">US growth is from a low base after the 2025 tariffs.</text>
+</svg>
