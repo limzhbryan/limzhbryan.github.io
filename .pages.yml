@@ -49,6 +49,14 @@ content:
           - { name: read_time, label: Reading time, type: string, description: "For example: 6 min read" }
           - { name: external_url, label: Link to another site (optional), type: string, description: "For research papers or pieces published elsewhere (journal page, PDF or SSRN link). If filled in, the title links there." }
           - { name: body, label: Article text, type: rich-text, description: "Leave empty for a piece that only links elsewhere." }
+          - name: watch
+            label: "What I'd Watch (optional)"
+            type: object
+            list: true
+            description: "A short boxed list shown at the end of the piece, just above the references. Your own view. Two to four items is plenty."
+            fields:
+              - { name: signpost, label: What to watch, type: string }
+              - { name: implication, label: What it would mean, type: text }
 
   - name: markets
     label: Macro

@@ -209,6 +209,33 @@ details.more[open] .more-rows { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #mk-heat { --neg: #D2654F; --pos: #5FA676; } }
 :root[data-theme="dark"] #mk-heat { --neg: #D2654F; --pos: #5FA676; }
 .heat-wrap { position: relative; }
+.lng { display: grid; gap: 22px; }
+.lng-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; }
+.lng-cell { border-top: 2px solid var(--ink); padding-top: 12px; display: grid; gap: 4px; align-content: start; }
+.lng-cell.thin { border-top-width: 1px; border-color: var(--rule); }
+.lng-cell h3 { font-size: 19px; }
+.lng-cell .desc { font-family: var(--ui); font-size: 13px; color: var(--muted); line-height: 1.4; }
+.lng-cell .val { font-family: var(--ui); font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.lng-cell .val small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 4px; }
+.lng-arb { width: 100%; border-collapse: collapse; font-family: var(--ui); font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.lng-arb th, .lng-arb td { text-align: right; padding: 9px 0 9px 16px; border-bottom: 1px solid var(--rule); }
+.lng-arb th:first-child, .lng-arb td:first-child { text-align: left; padding-left: 0; }
+.lng-arb th { font-weight: 600; font-size: 12.5px; color: var(--muted); }
+.lng-arb .up { color: #3B7D52; font-weight: 600; } .lng-arb .down { color: #B5412E; font-weight: 600; }
+.lng-note { font-size: 18px; line-height: 1.5; border-left: 3px solid var(--link); padding: 2px 0 2px 16px; }
+.lng-note .lbl { display: block; font-family: var(--ui); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.lng details { font-family: var(--ui); font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.lng details summary { cursor: pointer; color: var(--link); }
+@media (max-width: 640px) { .lng-row { grid-template-columns: 1fr; gap: 14px; } }
+.watch { border: 1px solid var(--rule); border-top: 3px solid var(--accent); background: #F4F1EC; padding: 22px 24px 18px; display: grid; gap: 14px; margin: 8px 0 4px; }
+.watch h2 { font-size: 24px; margin: 0; }
+.watch .by { font-family: var(--ui); font-size: 12.5px; color: var(--muted); margin-top: -8px; }
+.watch ol { margin: 0; padding: 0; list-style: none; counter-reset: w; display: grid; gap: 14px; }
+.watch li { counter-increment: w; display: grid; grid-template-columns: 30px 1fr; gap: 2px 8px; }
+.watch li::before { content: counter(w); grid-row: span 2; font-family: var(--serif); font-size: 26px; line-height: 1; color: var(--accent); }
+.watch li strong { font-size: 18px; }
+.watch li span { font-size: 16.5px; color: #3A424C; line-height: 1.45; }
+@media (prefers-color-scheme: dark) { .watch { background: transparent; } .watch li span { color: inherit; } }
 .comm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px; }
 .comm-card { display: grid; gap: 6px; align-content: start; padding: 16px 0 22px; border-top: 2px solid var(--ink); }
 .comm-card h3 { font-size: 21px; }
@@ -444,6 +471,7 @@ details.more[open] .more-rows { display: none; }
         <p class="mk-meta" id="my-take-meta"></p>
       </section>
       <section class="stack"><h2 class="sec">Energy</h2><div id="b-energy" aria-live="polite"><p class="muted small">Loading…</p></div></section>
+      <section class="stack" id="mk-lng"><h2 class="sec">LNG Spreads</h2><p class="muted col">Asian LNG, European gas and US gas side by side in US$/MMBtu, and whether a US cargo pays its way</p><div id="lng-panel" class="lng"><p class="muted small">Loading…</p></div></section>
       <section class="stack" id="mk-comm">
         <h2 class="sec">Spreads and Curves</h2>
         <p class="muted col">The spreads that oil, refining and LNG desks watch every day</p>
@@ -666,10 +694,15 @@ function renderWriting(filter, page = 1) {
 function renderArticle(slug) {
   const a = ARTICLES.find(x => x.slug === slug);
   if (!a) return false;
+  const watch = (a.watch || []).filter(w => w && w.signpost);
+  const watchHtml = watch.length ? `<aside class="watch"><h2>What I'd Watch</h2><p class="by">My own view, drawn from the analysis above</p><ol>${watch.map(w => `<li><strong>${esc(w.signpost)}</strong>${w.implication ? `<span>${esc(w.implication)}</span>` : ""}</li>`).join("")}</ol></aside>` : "";
+  let body = paras(a.body);
+  const refAt = body.search(/<h[234][^>]*>\s*References/);
+  body = refAt >= 0 ? body.slice(0, refAt) + watchHtml + body.slice(refAt) : body + watchHtml;
   $("article-view").innerHTML = `<header><h1>${esc(a.title)}</h1><p class="dek">${esc(a.summary)}</p>
     <p class="byline">Bryan Lim · ${esc(longDate(a.date))}${a.venue ? " · " + esc(a.venue) : ""}${a.read_time ? " · " + esc(a.read_time) : ""}</p></header>
     ${a.why_it_matters ? `<div class="why"><strong>Why it matters</strong><p>${esc(a.why_it_matters)}</p></div>` : ""}
-    <div class="prose">${paras(a.body)}<p class="small"><a href="#writing">← All Writing</a></p></div>`;
+    <div class="prose">${body}<p class="small"><a href="#writing">← All Writing</a></p></div>`;
   document.title = a.title + " · Bryan Lim";
   return true;
 }
@@ -856,6 +889,32 @@ function curveChart(curve) {
     ${curve.map((c, i) => `<circle cx="${x(i)}" cy="${y(c.price)}" r="2.5" fill="var(--accent)"/><text x="${x(i)}" y="${ht + 12}" text-anchor="middle">${mon(c)}</text>`).join("")}
   </svg>`;
 }
+
+// LNG spreads panel: JKM, TTF and Henry Hub from the price board, all in US$/MMBtu.
+// Rough cost of a US Gulf cargo: 115% of Henry Hub for feedgas, a liquefaction fee, then shipping and regas.
+const LNG_COST = { feed: 1.15, liq: 2.50, europe: 1.36, asia: 2.40 };
+function renderLng(series) {
+  const get = id => (series || []).find(s => s.id === id);
+  const j = get("JKM"), t = get("TTF"), h = get("DHHNGSP");
+  if (!j || !t || !h) { $("mk-lng").hidden = true; return; }
+  const J = j.latest, T = t.latest, H = h.latest, f2 = v => fmtNum(v, 2), sg = v => (v > 0 ? "+" : v < 0 ? "−" : "") + fmtNum(Math.abs(v), 2);
+  const price = (name, desc, s) => `<div class="lng-cell"><h3>${name}</h3><span class="desc">${desc}</span><span class="val">${f2(s.latest)}<small>US$/MMBtu</small></span><span class="desc">${s.change_1d != null ? `<span style="color:${s.change_1d >= 0 ? "#3B7D52" : "#B5412E"}">${s.change_1d > 0 ? "+" : ""}${s.change_1d.toFixed(1)}%</span> 1D · ` : ""}As of ${esc(fmtDate(s.date))}</span></div>`;
+  const spread = (name, desc, v) => `<div class="lng-cell thin"><h3>${name}</h3><span class="desc">${desc}</span><span class="val">${sg(v)}<small>US$/MMBtu</small></span></div>`;
+  const base = LNG_COST.feed * H + LNG_COST.liq, eu = base + LNG_COST.europe, as = base + LNG_COST.asia;
+  const mEu = T - eu, mAs = J - as, gap = J - T, extraShip = LNG_COST.asia - LNG_COST.europe;
+  const both = mEu > 0 && mAs > 0;
+  const note = mEu <= 0 && mAs <= 0
+    ? `On these assumptions, neither Europe nor Asia currently covers the full cost of a US cargo, so the arbitrage looks shut.`
+    : `On these assumptions, a US Gulf cargo covers its full cost to ${both ? "both Europe and Asia" : (mEu > 0 ? "Europe but not Asia" : "Asia but not Europe")}${both ? `, with about US$${f2(Math.min(mEu, mAs))} to US$${f2(Math.max(mEu, mAs))}/MMBtu to spare` : ""}. Asia's ${gap >= 0 ? "premium" : "discount"} of US$${f2(Math.abs(gap))} over Europe ${gap >= 0 && gap < extraShip ? `is smaller than the extra US$${f2(extraShip)} of shipping, so Europe is the better destination` : gap >= extraShip ? `more than pays for the extra US$${f2(extraShip)} of shipping, so Asia is the better destination` : `and the longer voyage both point to Europe as the better destination`}.`;
+  const row = (dest, bench, p, cost, m) => `<tr><td>${dest}</td><td>${bench} ${f2(p)}</td><td>${f2(cost)}</td><td class="${m > 0 ? "up" : "down"}">${sg(m)}</td><td class="${m > 0 ? "up" : "down"}">${m > 0 ? "Open" : "Shut"}</td></tr>`;
+  $("lng-panel").innerHTML = `
+    <div class="lng-row">${price("JKM (Asia)", "Japan Korea Marker LNG, front month", j)}${price("TTF (Europe)", "Dutch hub gas, front month, converted from €/MWh", t)}${price("Henry Hub (US)", "US gas, front month", h)}</div>
+    <div class="lng-row">${spread("JKM–TTF", "Asia over Europe", J - T)}${spread("JKM–Henry Hub", "Asia over US", J - H)}${spread("TTF–Henry Hub", "Europe over US", T - H)}</div>
+    <div><table class="lng-arb"><thead><tr><th>US Gulf Cargo To</th><th>Sells At</th><th>Rough Cost Delivered</th><th>Margin</th><th>Arbitrage</th></tr></thead>
+      <tbody>${row("Northwest Europe", "TTF", T, eu, mEu)}${row("Japan and Korea", "JKM", J, as, mAs)}</tbody></table></div>
+    <p class="lng-note"><span class="lbl">Automated Reading</span>${esc(note)}</p>
+    <details><summary>Assumptions</summary><p>Rough cost delivered = 115% of Henry Hub for feedgas + US$${f2(LNG_COST.liq)} liquefaction fee + shipping and regasification (US$${f2(LNG_COST.europe)} to Northwest Europe, US$${f2(LNG_COST.asia)} to Japan and Korea via Panama). Shipping uses an illustrative charter rate and moves with freight markets; a cargo routed round the Cape costs more. The liquefaction fee is usually paid whether or not a cargo sails, so in the short run cargoes still lift as long as the price covers feedgas and shipping. Prices are front-month futures from Yahoo Finance; TTF is converted at the day's EUR/USD rate (1 MWh = 3.412 MMBtu). It is a rule of thumb rather than a trading signal.</p></details>`;
+}
 function renderCommodities(cm) {
   if (!cm || !cm.items || !cm.items.length) { $("comm-spreads").innerHTML = `<p class="muted small">Commodity data is updating, please check back shortly</p>`; return; }
   const cardHtml = c => {
@@ -874,7 +933,7 @@ function renderCommodities(cm) {
       <span class="desc">As of ${esc(fmtDate(c.date))}</span>
     </div>`;
   };
-  $("comm-spreads").innerHTML = cm.items.filter(c => !c.proxy).map(cardHtml).join("");
+  $("comm-spreads").innerHTML = cm.items.filter(c => !c.proxy && c.id !== "jkm_ttf").map(cardHtml).join("");
   $("comm-freight").innerHTML = cm.items.filter(c => c.proxy).map(cardHtml).join("");
   $("comm-meta").textContent = "Spreads and freight: Yahoo Finance futures and ETF prices, refreshed hourly on weekdays";
 }
@@ -1063,6 +1122,7 @@ async function loadMarkets() {
     renderRisk(data.risk);
     renderTicker(data);
     renderCommodities(data.commodities);
+    renderLng(data.series);
     loadInventory();
     const u = new Date(data.updated.replace("Z", ":00Z"));
     upd.textContent = "Last refreshed " + u.toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Singapore" }) + " (Singapore time). Prices refresh hourly on weekdays and, where FRED publishes the same series, are checked against it before they are shown";
