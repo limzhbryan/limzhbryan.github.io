@@ -26,7 +26,11 @@ content:
       - name: articles
         label: Posts (newest appear first automatically)
         type: object
-        list: true
+        # Each post in the editor list is labelled with its title and status instead of "Item #".
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} ({status})"
         fields:
           - { name: title, label: Title, type: string, required: true }
           - name: status
