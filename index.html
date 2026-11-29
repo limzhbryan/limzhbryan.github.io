@@ -682,7 +682,9 @@ function renderResume(r) {
   (r.education || []).forEach(e => { const g = eduGroups[eduGroups.length - 1]; if (g && g.school === e.school) g.items.push(e); else eduGroups.push({ school: e.school, items: [e] }); });
   $("cv-education").innerHTML = eduGroups.map(g => `<div class="job edu"><h3>${esc(g.school)}</h3>${g.items.map(e => `<span class="deg">${esc(e.qualification)}</span><span class="when">${esc(e.dates)}</span>`).join("")}</div>`).join("");
   const teach = r.teaching || [];
-  $("cv-teaching").innerHTML = teach.map(t => `<div class="job"><h3>${esc(t.organisation)}</h3><span class="when">${esc(t.dates || "")}</span><span class="role">${String(t.role || "").split("\n").map(esc).join("<br>")}</span></div>`).join("");
+  const teachGroups = [];
+  teach.forEach(t => { const g = teachGroups[teachGroups.length - 1]; if (g && g.org === t.organisation) g.items.push(t); else teachGroups.push({ org: t.organisation, items: [t] }); });
+  $("cv-teaching").innerHTML = teachGroups.map(g => `<div class="job edu"><h3>${esc(g.org)}</h3>${g.items.map(t => `<span class="deg">${String(t.role || "").split("\n").map(esc).join("<br>")}</span><span class="when">${esc(t.dates || "")}</span>`).join("")}</div>`).join("");
   $("cv-teaching-sec").hidden = !teach.length;
   $("cv-leadership").innerHTML = (r.leadership || []).map(l => `<div class="job"><h3>${esc(l.organisation)}</h3><span class="when">${esc(l.dates)}</span><span class="role">${esc(l.role)}</span></div>`).join("");
   $("cv-skills").textContent = r.skills || "";
