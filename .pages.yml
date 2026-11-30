@@ -30,7 +30,7 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: "{title} ({status})"
+            summary: "{fields.title} ({fields.status})"
         fields:
           - { name: title, label: Title, type: string, required: true }
           - name: status
