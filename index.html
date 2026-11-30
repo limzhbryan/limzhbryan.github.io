@@ -209,6 +209,15 @@ details.more[open] .more-rows { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #mk-heat { --neg: #D2654F; --pos: #5FA676; } }
 :root[data-theme="dark"] #mk-heat { --neg: #D2654F; --pos: #5FA676; }
 .heat-wrap { position: relative; }
+.watch { border: 1px solid var(--rule); border-top: 3px solid var(--accent); background: #F4F1EC; padding: 22px 24px 18px; display: grid; gap: 14px; margin: 8px 0 4px; }
+.watch h2 { font-size: 24px; margin: 0; }
+.watch ol { margin: 0; padding: 0; list-style: none; counter-reset: w; display: grid; gap: 14px; }
+.watch li { counter-increment: w; display: grid; grid-template-columns: 30px 1fr; gap: 2px 8px; }
+.watch li::before { content: counter(w); grid-row: span 2; font-family: var(--serif); font-size: 26px; line-height: 1; color: var(--accent); }
+.watch li strong { font-size: 18px; }
+.watch li span { font-size: 16.5px; color: #3A424C; line-height: 1.45; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .watch { background: transparent; } :root:not([data-theme="light"]) .watch li span { color: inherit; } }
+:root[data-theme="dark"] .watch { background: transparent; } :root[data-theme="dark"] .watch li span { color: inherit; }
 .comm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px; }
 .comm-card { display: grid; gap: 6px; align-content: start; padding: 16px 0 22px; border-top: 2px solid var(--ink); }
 .comm-card h3 { font-size: 21px; }
@@ -666,10 +675,15 @@ function renderWriting(filter, page = 1) {
 function renderArticle(slug) {
   const a = ARTICLES.find(x => x.slug === slug);
   if (!a) return false;
+  const watch = (a.watch || []).filter(w => w && w.signpost);
+  const watchHtml = watch.length ? `<aside class="watch"><h2>What I'd Watch</h2><ol>${watch.map(w => `<li><strong>${esc(w.signpost)}</strong>${w.implication ? `<span>${esc(w.implication)}</span>` : ""}</li>`).join("")}</ol></aside>` : "";
+  let body = paras(a.body);
+  const refAt = body.search(/<h[234][^>]*>\s*References/);
+  body = refAt >= 0 ? body.slice(0, refAt) + watchHtml + body.slice(refAt) : body + watchHtml;
   $("article-view").innerHTML = `<header><h1>${esc(a.title)}</h1><p class="dek">${esc(a.summary)}</p>
     <p class="byline">Bryan Lim · ${esc(longDate(a.date))}${a.venue ? " · " + esc(a.venue) : ""}${a.read_time ? " · " + esc(a.read_time) : ""}</p></header>
     ${a.why_it_matters ? `<div class="why"><strong>Why it matters</strong><p>${esc(a.why_it_matters)}</p></div>` : ""}
-    <div class="prose">${paras(a.body)}<p class="small"><a href="#writing">← All Writing</a></p></div>`;
+    <div class="prose">${body}<p class="small"><a href="#writing">← All Writing</a></p></div>`;
   document.title = a.title + " · Bryan Lim";
   return true;
 }
