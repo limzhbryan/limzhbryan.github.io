@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "countries": [
   {
    "id": "840",
@@ -19,11 +19,11 @@
    "name": "China",
    "items": [
     {
-     "headline": "The factory slump likely extended into November, even as exports held up",
-     "score": -0.3,
-     "source": "Reuters via Investing.com",
-     "url": "https://www.investing.com/news/economic-indicators/chinas-factory-slump-likely-extends-to-november-despite-solid-exports-5053040",
-     "date": "2026-11-27"
+     "headline": "The official factory PMI edged up to 49.4 in November from 49.3, a second month of contraction, as production picked up but new orders stayed flat",
+     "score": -0.2,
+     "source": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202611/1375316.shtml",
+     "date": "2026-11-30"
     },
     {
      "headline": "October retail sales grew just 0.4% and fixed-asset investment fell 8.1% in the first ten months, though industrial output rose 4.8%",
@@ -99,11 +99,11 @@
    "name": "India",
    "items": [
     {
-     "headline": "Economists expect Q2 FY27 growth to stay above 7% despite headwinds",
+     "headline": "Growth came in at 7.9% in the July to September quarter, up from 7.8%, led by manufacturing up 12%",
      "score": 0.6,
-     "source": "Business Today",
-     "url": "https://www.businesstoday.in/latest/economy/story/indias-gdp-growth-likely-to-stay-above-7-in-q2fy27-despite-headwinds-569788-2026-11-27",
-     "date": "2026-11-27"
+     "source": "Scroll.in",
+     "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
+     "date": "2026-11-30"
     }
    ]
   },
@@ -194,18 +194,18 @@
    "name": "Saudi Arabia",
    "items": [
     {
+     "headline": "OPEC+ kept its production targets unchanged and pushed decisions on new capacity baselines to June 2027",
+     "score": 0.0,
+     "source": "Rigzone",
+     "url": "https://www.rigzone.com/news/opec_buys_time_but_market_wont_wait-30-nov-2026-185196-article/",
+     "date": "2026-11-30"
+    },
+    {
      "headline": "Houthi attacks on the Ras Tanura and Jazan refineries raised supply worries",
      "score": -0.5,
      "source": "The National",
      "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/",
      "date": "2026-11-27"
-    },
-    {
-     "headline": "Missiles and drones aimed at Riyadh and the oil-rich Eastern Province were intercepted as Houthi strikes on energy sites escalate",
-     "score": -0.4,
-     "source": "Reuters via bdnews24",
-     "url": "https://bdnews24.com/world/middle-east/pn9mrbg0ac",
-     "date": "2026-11-15"
     }
    ]
   },

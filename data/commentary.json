@@ -1,19 +1,27 @@
 {
- "date": "2026-11-27",
- "headline": "Oil Stays Tight as Buyers Pay Up for Prompt Barrels, and Diesel Is Still the Pinch Point",
+ "date": "2026-11-30",
+ "headline": "Oil Ends November Down by Close to a Fifth as Gulf Exports Recover, While OPEC+ Holds Steady",
  "paragraphs": [
-  "The oil market is still tight, and the futures curve tells us that quite clearly. Brent's front month is trading about US$12.50 a barrel above the contract six months out, which means buyers are paying a big premium to get oil now rather than later. As long as shipping through the Strait of Hormuz remains disrupted, that premium is unlikely to go away quickly.",
-  "At the same time, diesel is where the real squeeze is. US distillate stocks are about 6% below their five-year average, even with refineries running at close to full capacity. Hence, refining margins are still fairly wide, although they have come off over the past month. In gas, Asia and Europe are paying almost the same price for LNG, so cargoes have little reason to favour one region over the other for now.",
-  "What should we watch? Sunday's OPEC+ meeting, any news on shipping through Hormuz, and whether US diesel stocks finally start to rebuild."
+  "Oil finished November with its first monthly fall since June. On Monday, Brent settled at about US$95.7 a barrel and WTI at about US$82.4, which leaves the two benchmarks down by roughly 18% to 21% for the month, depending on the contract. The main reason is that Middle East producers have kept exporting despite tanker attacks around the Strait of Hormuz and strikes on Saudi energy facilities. However, those same attacks are still stopping prices from falling much further.",
+  "At the same time, OPEC+ chose to keep things as they are. At its meeting on Sunday, the group did not change its production targets, extended its review of members' production capacity to the end of March, and left a decision on new capacity baselines to its next ministerial meeting on 6 June 2027. This means the market gets no extra barrels from the group for now, but also no cuts, so the focus stays on how much Gulf oil actually reaches buyers.",
+  "What should we watch? The US weekly oil stocks report on Wednesday will show whether crude and diesel inventories are still drawing, and Friday's US jobs report will give a read on demand. Until then, the Brent curve is still in backwardation, so the prompt market remains tight even after November's fall."
  ],
  "sources": [
   {
-   "title": "The National: Oil set to post weekly gain as Middle East attacks stoke supply concerns",
-   "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
+   "title": "The Circuitry: Brent settles at $95.66 and WTI at $82.40 after a 21% November drop",
+   "url": "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z"
   },
   {
-   "title": "EIA Weekly Petroleum Status Report",
-   "url": "https://www.eia.gov/petroleum/supply/weekly/"
+   "title": "Reuters via Yahoo Finance: Oil heads for first monthly loss since June",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+  },
+  {
+   "title": "Rigzone: OPEC Buys Time but Market Won't Wait",
+   "url": "https://www.rigzone.com/news/opec_buys_time_but_market_wont_wait-30-nov-2026-185196-article/"
+  },
+  {
+   "title": "The National: Opec+ set to hold output steady as capacity audit row delays 2027 quotas",
+   "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
   }
  ]
 }

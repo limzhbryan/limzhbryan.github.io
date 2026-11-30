@@ -1,14 +1,6 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "events": [
-  {
-   "series": "opec",
-   "title": "OPEC+ Meeting",
-   "why": "Seven key OPEC+ producers decide how much oil to pump in the coming months, which sets the tone for crude supply",
-   "source": "OPEC",
-   "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
-   "date": "2026-11-29"
-  },
   {
    "series": "eia",
    "title": "US Weekly Oil Stocks",
