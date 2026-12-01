@@ -602,6 +602,8 @@ const inline = s => esc(s)
 function paras(t) {
   t = String(t || "");
   if (/<\w+[^>]*>/.test(t)) return t;
+  // The Pages CMS editor saves text with markdown escapes (\[, \_) and &amp;; undo them so they don't show on the page.
+  t = t.replace(/\\([\\`*_{}\[\]()#+\-.!|~>])/g, "$1").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
   return t.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).map(b => {
     const lines = b.split("\n").map(l => l.trim()).filter(Boolean);
     if (lines.every(l => /^\d+[.)]\s/.test(l))) return `<ol>${lines.map(l => `<li>${inline(l.replace(/^\d+[.)]\s+/, ""))}</li>`).join("")}</ol>`;
