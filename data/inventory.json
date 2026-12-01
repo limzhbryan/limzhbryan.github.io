@@ -75,7 +75,7 @@
    "avg": "–"
   }
  ],
- "period": "US: week to 20 Nov 2026 (EIA, released 25 Nov). Singapore: week to 18 Nov 2026 (Enterprise Singapore). mb = million barrels",
+ "period": "US week to 20 Nov, Singapore week to 18 Nov · mb = million barrels",
  "sources": [
   {
    "title": "EIA Weekly Petroleum Status Report",
@@ -90,5 +90,5 @@
    "url": "https://www.engine.online/news/singapore-fuel-oil-inventories-rise-9-pc-this-month-84a9"
   }
  ],
- "avg_note": "Average: for the US, the five-year average for the same week of the year (2021–2025, calculated from EIA weekly data). For Singapore, the November average so far (ENGINE, 27 Nov). Green is a build and red is a draw"
+ "avg_note": "Average: US 5-year same-week average (EIA); Singapore month-to-date (ENGINE)"
 }
