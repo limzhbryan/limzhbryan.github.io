@@ -396,7 +396,6 @@ details.more[open] .more-rows { display: none; }
         <a href="#commodities" class="strip-head" id="hs-head" hidden></a>
       </div>
       <div class="hs-dates" id="hs-dates" hidden></div>
-      <p class="mk-meta">Updated automatically each morning from the <a href="#commodities">Macro</a> page</p>
     </section>
   </div>
 
@@ -481,7 +480,7 @@ details.more[open] .more-rows { display: none; }
     <div class="mk-panel stack" data-panel="macro" hidden style="gap:56px">
     <section class="stack" id="mk-heat">
       <h2 class="sec">Macro Heat Map</h2>
-      <p class="muted col" id="heat-intro">The latest economic news from major economies, shaded from negative (red) to positive (green). Hover over or tap a country to read its headlines</p>
+      <p class="muted col" id="heat-intro">Economic news by country, from red (negative) to green (positive). Tap a country for its headlines</p>
       <div class="heat-wrap">
         <svg id="heat-map" role="img" aria-label="World map shaded by macro news sentiment"></svg>
         <div class="heat-tip" id="heat-tip" hidden></div>
@@ -496,7 +495,7 @@ details.more[open] .more-rows { display: none; }
       <p class="muted col">Financial stress tends to spill over into commodities through a stronger dollar, tighter credit and weaker demand, so these are the gauges I watch</p>
       <div class="risk-head" id="risk-head"></div>
       <div class="risk-grid" id="risk-grid"></div>
-      <p class="mk-meta">Each gauge turns amber or red when it crosses a level that has historically gone with market stress. Data: FRED, Federal Reserve Bank of St. Louis, with the VIX from the price board. Refreshed hourly on weekdays</p>
+      <p class="mk-meta">Data: FRED, VIX from the price board</p>
     </section>
     </div>
     <div class="mk-panel stack" data-panel="dates" hidden>
@@ -628,6 +627,8 @@ function renderContact(c) {
 }
 function renderMarketsText(m) {
   $("markets-intro").textContent = m.intro || "";
+  $("markets-intro").hidden = !m.intro;
+  $("markets-note").hidden = !m.note;
   $("markets-note").textContent = m.note || "";
 
 }
@@ -777,7 +778,7 @@ async function loadCommentary() {
     const srcs = (c.sources || []).filter(s => /^https?:\/\//.test(s.url)).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(" · ");
     if (c.headline) { $("strip-head").textContent = c.headline; $("mk-strip").hidden = false; homeStrip("hs-head", c.headline, "Morning Brief: "); }
     $("my-take-body").innerHTML = `${c.headline ? `<h3>${esc(c.headline)}</h3>` : ""}${c.paragraphs.map(p => `<p>${esc(p)}</p>`).join("")}`;
-    $("my-take-meta").innerHTML = `${esc(fmtDate(c.date))} · Compiled automatically each morning from the latest prices on this page and the news sources linked here${srcs ? `<span class="kd-src">Sources: ${srcs}</span>` : ""}`;
+    $("my-take-meta").innerHTML = `${esc(fmtDate(c.date))} · Automated Summary${srcs ? `<span class="kd-src">Sources: ${srcs}</span>` : ""}`;
     $("my-take").hidden = false;
   } catch (e) { /* box stays hidden */ }
 }
@@ -845,7 +846,7 @@ async function loadHeat() {
     const rows = [...data.countries].sort((a, b) => b.score - a.score);
     $("heat-list").innerHTML = rows.map(c => `<div class="heat-row"><span class="dot" style="background:${color(c.score)}"></span><h3>${esc(c.name)}</h3><span class="sc ${heatLabel(c.score)}">${heatLabel(c.score)} (${sc(c.score)})</span>${c.items.map(i =>
       `<p>${esc(i.headline)} <span class="sc ${heatLabel(i.score)}">${sc(i.score)}</span> <span class="hl-meta">${safeUrl(i.url) ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)}</a>` : esc(i.source || "")}${i.date ? ", " + esc(fmtDate(i.date)) : ""}</span></p>`).join("")}</div>`).join("");
-    $("heat-meta").textContent = `Updated ${fmtDate(data.updated)}. Scores run from -1 (very negative) to +1 (very positive) and are set automatically each morning from up to three of each economy's most market-relevant recent stories, weighted towards the newest. Stories are replaced when newer news supersedes them, and nothing older than about two weeks is kept unless it is still driving markets. They are a rough guide, not a forecast`;
+    $("heat-meta").textContent = `Updated ${fmtDate(data.updated)} · Automated daily`;
   } catch (e) {
     $("mk-heat").hidden = true;
   }
@@ -890,7 +891,7 @@ function renderCommodities(cm) {
   };
   $("comm-spreads").innerHTML = cm.items.filter(c => !c.proxy).map(cardHtml).join("");
   $("comm-freight").innerHTML = cm.items.filter(c => c.proxy).map(cardHtml).join("");
-  $("comm-meta").textContent = "Spreads and freight: Yahoo Finance futures and ETF prices, refreshed hourly on weekdays";
+  $("comm-meta").hidden = true;
 }
 async function loadInventory() {
   try {
@@ -905,7 +906,7 @@ async function loadInventory() {
     $("inv-body").innerHTML = `${n.headline ? `<h3 style="font-size:24px">${esc(n.headline)}</h3>` : ""}
       ${n.paragraphs.map(p => `<p class="mk-summary">${esc(p)}</p>`).join("")}
       ${rows ? `<table class="inv-table"><thead><tr><th>Stocks</th><th>Level</th><th>Weekly Change</th>${hasAvg ? "<th>Average</th>" : ""}</tr></thead><tbody>${rows}</tbody></table>` : ""}
-      ${n.avg_note ? `<p class="mk-meta">${esc(n.avg_note)}</p>` : ""}<p class="mk-meta">Compiled automatically each week from the data sources below. ${esc(n.period || "")}${srcs ? " · Sources: " + srcs : ""}</p>`;
+      ${n.avg_note ? `<p class="mk-meta">${esc(n.avg_note)}</p>` : ""}<p class="mk-meta">Automated weekly note · ${esc(n.period || "")}${srcs ? " · Sources: " + srcs : ""}</p>`;
     $("mk-inv").hidden = false;
   } catch (e) { /* no note yet */ }
 }
@@ -955,7 +956,7 @@ function renderRisk(list) {
     <h3>${esc(r.name)}</h3><span class="desc">${esc(r.desc)}</span>
     <span class="val">${riskValue(r)} <span class="st">${RISK_WORD[r.status]}</span></span>
     ${riskSpark(r)}
-    ${r.rule ? `<span class="rule">${esc(r.rule)}${typeof r.change_1m === "number" ? ` (past month: ${r.change_1m > 0 ? "+" : ""}${r.change_1m.toFixed(2)} pts)` : ""}</span>` : ""}
+    ${r.rule ? `<span class="rule">${esc(r.rule)}${typeof r.change_1m === "number" ? ` (past month ${r.change_1m > 0 ? "+" : ""}${r.change_1m.toFixed(2)} pts)` : ""}</span>` : ""}
     <span class="ctx">${esc(riskContext(r))} · as of ${esc(fmtDate(r.date))}${r.id === "STLFSI4" ? " (weekly)" : ""}</span></div>`).join("");
   $("mk-risk").hidden = false;
 }
@@ -988,7 +989,7 @@ function renderTicker(data) {
   const track = $("tk-track");
   track.innerHTML = `<span class="tk-set">${items}</span><span class="tk-set tk-dup" aria-hidden="true">${items}</span>`;   // doubled so the scroll loops seamlessly
   track.style.setProperty("--tk-dur", Math.max(40, data.series.length * 5) + "s");
-  $("tk-note").innerHTML = 'Same prices as the board below, refreshed hourly on weekdays. For live quotes, see <a href="https://www.tradingview.com/markets/" target="_blank" rel="noopener">TradingView ↗</a> (external site; its prices can differ slightly from the board, for example where it shows CFDs rather than futures)';
+  $("tk-note").innerHTML = 'Live quotes: <a href="https://www.tradingview.com/markets/" target="_blank" rel="noopener">TradingView ↗</a>';
   $("mk-ticker").hidden = false;
 }
 // Mirrors the strip at the top of the Macro page onto the Home page.
@@ -1044,7 +1045,7 @@ async function loadCalendar() {
     if (!r.ok) return;
     const d = await r.json();
     CAL = (d.events || []).filter(e => e && e.title && (e.at || e.date));
-    $("kd-meta").textContent = `Times are in Singapore time (SGT). Dates come from each organiser's official calendar and are checked every morning${d.updated ? ", last on " + fmtDate(d.updated) : ""}. Recurring releases show only the next one`;
+    $("kd-meta").textContent = `Times in SGT · Official calendars${d.updated ? ", checked " + fmtDate(d.updated) : ""}`;
     renderCalendar();
     setInterval(renderCalendar, 60000);
   } catch (e) { /* the box stays hidden */ }
@@ -1079,7 +1080,7 @@ async function loadMarkets() {
     renderCommodities(data.commodities);
     loadInventory();
     const u = new Date(data.updated.replace("Z", ":00Z"));
-    upd.textContent = "Last refreshed " + u.toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Singapore" }) + " (Singapore time). Prices refresh hourly on weekdays and, where FRED publishes the same series, are checked against it before they are shown";
+    upd.textContent = "Updated " + u.toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Singapore" }) + " SGT · Hourly on weekdays";
   } catch (e) {
     upd.textContent = "Market data is updating, please check back shortly";
   }

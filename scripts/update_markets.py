@@ -68,11 +68,11 @@ RISK = [
     ("DTWEXBGS", "Dollar Squeeze", "Broad US dollar index, change over the past month", "%", 1, "change", 1.5, 3.0),
 ]
 RISK_RULES = {  # plain-English thresholds shown on each gauge
-    "BAMLH0A0HYM2": "Green below 4%, amber 4–6%, red above 6%. Also amber if the spread widens by more than 1 point in a month",
-    "VIXCLS": "Green below 20, amber 20–30, red above 30",
-    "T10Y2Y": "Green above 0.25 pts, amber 0–0.25, red when the curve inverts (below 0)",
-    "STLFSI4": "Green below 0 (calmer than average), amber 0–1, red above 1",
-    "DTWEXBGS": "Green below +1.5% in a month, amber +1.5% to +3%, red above +3%",
+    "BAMLH0A0HYM2": "Amber 4–6% or a 1 pt jump in a month, red above 6%",
+    "VIXCLS": "Amber 20–30, red above 30",
+    "T10Y2Y": "Amber 0–0.25 pts, red below 0",
+    "STLFSI4": "Amber 0–1, red above 1",
+    "DTWEXBGS": "Amber +1.5% to +3% in a month, red above +3%",
 }
 HY_JUMP = 1.0  # percentage points of widening within a month that turns the credit gauge amber
 OUT = Path(__file__).resolve().parent.parent / "data" / "markets.json"
