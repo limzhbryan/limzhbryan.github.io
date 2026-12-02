@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "events": [
-  {
-   "series": "eia",
-   "title": "US Weekly Oil Stocks",
-   "why": "Shows whether US crude, petrol and diesel stocks built or drew last week, which often moves oil prices on the day",
-   "source": "EIA",
-   "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-   "at": "2026-12-02T15:30:00Z"
-  },
   {
    "series": "ngstor",
    "title": "US Weekly Gas Storage",
