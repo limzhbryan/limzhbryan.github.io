@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "events": [
-  {
-   "series": "ngstor",
-   "title": "US Weekly Gas Storage",
-   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
-   "source": "EIA",
-   "url": "https://ir.eia.gov/ngs/schedule.html",
-   "at": "2026-12-03T15:30:00Z"
-  },
   {
    "series": "usjobs",
    "title": "US Jobs Report (Non-Farm Payrolls)",

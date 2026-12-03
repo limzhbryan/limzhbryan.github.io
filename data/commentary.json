@@ -1,23 +1,23 @@
 {
- "date": "2026-12-02",
- "headline": "Oil Extends Its Bounce Even as US Crude Stocks Build More Than Expected",
+ "date": "2026-12-03",
+ "headline": "Oil Gives Back Some of Its Gains as Traders Take Profits and US Crude Stocks Keep Building",
  "paragraphs": [
-  "Oil gained for a second day on Wednesday, with Brent rising about 1% to around US$96 a barrel and WTI trading above US$87. Concern over attacks on shipping in the Gulf is still adding a risk premium to prices, which means traders are paying extra for the chance that supply could be disrupted.",
-  "What stands out is that the rise came despite a bearish US stocks report. The EIA said commercial crude inventories rose by 3.3 million barrels to 422.2 million in the week to 27 November, a much bigger build than analysts had expected. Gasoline and distillate stocks also rose, by 1.1 million and 1.2 million barrels. However, distillate stocks are still about 8% below their five-year average, so diesel remains the tight part of the barrel.",
-  "What should we watch? The EIA's gas storage figures on Thursday and the US jobs report on Friday, which will give a read on demand. If Gulf shipping calms down, these inventory builds could start to weigh on prices again."
+  "Oil fell on Thursday, giving back part of its two-day bounce. Brent's February contract settled about 2.5% lower at around US$92.9 a barrel, while WTI fell about 3% to around US$84.4. Traders booked profits in thin trading, and the latest US figures, which showed crude stocks rising for a fourth week in a row, added to the pressure.",
+  "However, the risks around the Strait of Hormuz have not gone away, and traders are still weighing the latest clashes between the US and Iran. This means the market keeps swinging between worries about too much oil in storage and the chance of a sudden supply disruption. In gas, US prices moved the other way, with Henry Hub rising by more than 3% on the day.",
+  "What should we watch? Friday's US jobs report will give a read on demand, and next week brings China's inflation data on 9 December and the Fed's decision early on 10 December, Singapore time. Until then, it seems likely that prices will keep reacting to every headline from the Gulf."
  ],
  "sources": [
   {
-   "title": "Reuters via BOE Report: US crude stocks, gasoline and distillate inventories rise, EIA says",
-   "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4/"
+   "title": "Rigzone (Bloomberg): Oil Falls as Traders Take Profits",
+   "url": "https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article"
   },
   {
-   "title": "Oil & Gas Journal: EIA: US crude oil inventories up 3.3 million bbl",
-   "url": "https://www.ogj.com/general-interest/economics-markets/news/55422602/eia-us-crude-oil-inventories-up-33-million-bbl"
+   "title": "FinScans: Oil prices slip over 2% as US crude inventories rise for fourth week",
+   "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-over-2-as-us-crude-inventories-rise-for"
   },
   {
-   "title": "CMB News: Oil futures snap higher as Middle East risk premium rebuilds",
-   "url": "https://commodity-board.com/oil-futures-snap-higher-as-middle-east-risk-premium-rebuilds"
+   "title": "Trading Economics: Crude oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
   }
  ]
 }
