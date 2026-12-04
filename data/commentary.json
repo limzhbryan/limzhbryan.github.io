@@ -1,23 +1,27 @@
 {
- "date": "2026-12-03",
- "headline": "Oil Gives Back Some of Its Gains as Traders Take Profits and US Crude Stocks Keep Building",
+ "date": "2026-12-04",
+ "headline": "Oil Ends the Week Lower as a Surprise Drop in US Jobs Adds to Oversupply Worries",
  "paragraphs": [
-  "Oil fell on Thursday, giving back part of its two-day bounce. Brent's February contract settled about 2.5% lower at around US$92.9 a barrel, while WTI fell about 3% to around US$84.4. Traders booked profits in thin trading, and the latest US figures, which showed crude stocks rising for a fourth week in a row, added to the pressure.",
-  "However, the risks around the Strait of Hormuz have not gone away, and traders are still weighing the latest clashes between the US and Iran. This means the market keeps swinging between worries about too much oil in storage and the chance of a sudden supply disruption. In gas, US prices moved the other way, with Henry Hub rising by more than 3% on the day.",
-  "What should we watch? Friday's US jobs report will give a read on demand, and next week brings China's inflation data on 9 December and the Fed's decision early on 10 December, Singapore time. Until then, it seems likely that prices will keep reacting to every headline from the Gulf."
+  "Oil fell again on Friday. Brent's February contract settled 1.4% lower at US$91.63 a barrel and WTI fell 1.4% to US$83.15, as thin trading and a weaker mood across markets pushed investors to cut risk before the weekend. The main headline was a weak US jobs report. US employers cut 6,000 jobs in November, when economists had expected a gain of around 90,000, which raises questions about how strong US fuel demand will be going into next year.",
+  "At the same time, the supply side is not helping. US crude stocks have now risen for four weeks in a row, and some banks expect the market to be in surplus next year. Hence, even with the risks around the Strait of Hormuz, traders seem to be worrying more about too much oil than too little.",
+  "What should we watch? China's inflation data on 9 December and the Fed's decision early on 10 December, Singapore time, followed by US inflation that evening. With the US job market looking softer, the Fed's tone could matter more than usual for the dollar and, through it, for oil."
  ],
  "sources": [
   {
-   "title": "Rigzone (Bloomberg): Oil Falls as Traders Take Profits",
-   "url": "https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article"
+   "title": "Rigzone (Bloomberg): Oil Ends Week Lower Amid Market Slump",
+   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article"
   },
   {
-   "title": "FinScans: Oil prices slip over 2% as US crude inventories rise for fourth week",
-   "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-over-2-as-us-crude-inventories-rise-for"
+   "title": "US Bureau of Labor Statistics: Employment Situation, November 2026",
+   "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
   },
   {
-   "title": "Trading Economics: Crude oil",
-   "url": "https://tradingeconomics.com/commodity/crude-oil"
+   "title": "First Trust: Nonfarm payrolls declined 6,000 in November",
+   "url": "https://www.ftportfolios.com/Commentary/EconomicResearch/2026/12/4/nonfarm-payrolls-declined-6,000-in-november"
+  },
+  {
+   "title": "Mansfield Energy: Week in Review",
+   "url": "https://mansfield.energy/2026/12/04/week-in-review-u-s-supply-growth-weighs-on-global-oil-prices/"
   }
  ]
 }

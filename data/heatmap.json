@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "countries": [
   {
    "id": "840",
    "name": "United States",
    "items": [
+    {
+     "headline": "Employers cut 6,000 jobs in November, far below the expected gain of about 90,000, although unemployment dipped to 4.0%",
+     "score": -0.5,
+     "source": "US Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+     "date": "2026-12-04"
+    },
     {
      "headline": "Q3 growth was revised up to a 4.3% annual rate from the 3.4% first estimate, mainly on stronger investment (notably software) and consumer spending",
      "score": 0.6,

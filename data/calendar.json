@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "events": [
-  {
-   "series": "usjobs",
-   "title": "US Jobs Report (Non-Farm Payrolls)",
-   "why": "Hiring and wage growth steer where US rates go next, which moves the dollar and the outlook for fuel demand",
-   "source": "US Bureau of Labor Statistics",
-   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-   "at": "2026-12-04T13:30:00Z",
-   "note": "November data"
-  },
   {
    "series": "cncpi",
    "title": "China Inflation (CPI and PPI)",
