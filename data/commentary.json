@@ -1,27 +1,23 @@
 {
- "date": "2026-12-04",
- "headline": "Oil Ends the Week Lower as a Surprise Drop in US Jobs Adds to Oversupply Worries",
+ "date": "2026-12-07",
+ "headline": "Oil Falls for a Third Day as Recovering Middle East Supply Outweighs Tanker Attacks",
  "paragraphs": [
-  "Oil fell again on Friday. Brent's February contract settled 1.4% lower at US$91.63 a barrel and WTI fell 1.4% to US$83.15, as thin trading and a weaker mood across markets pushed investors to cut risk before the weekend. The main headline was a weak US jobs report. US employers cut 6,000 jobs in November, when economists had expected a gain of around 90,000, which raises questions about how strong US fuel demand will be going into next year.",
-  "At the same time, the supply side is not helping. US crude stocks have now risen for four weeks in a row, and some banks expect the market to be in surplus next year. Hence, even with the risks around the Strait of Hormuz, traders seem to be worrying more about too much oil than too little.",
-  "What should we watch? China's inflation data on 9 December and the Fed's decision early on 10 December, Singapore time, followed by US inflation that evening. With the US job market looking softer, the Fed's tone could matter more than usual for the dollar and, through it, for oil."
+  "Oil gave up an early gain on Monday and settled lower for a third straight session. Brent for February fell 1.9% to US$89.89 a barrel and WTI for January dropped 1.9% to US$81.59. Prices first rose after several tankers were hit in the waters around Fujairah off the UAE, but the move faded as traders focused on recovering supply from the Middle East and the IEA's view that the market returns to surplus this quarter.",
+  "Furthermore, Saudi Aramco cut its January prices for Asian buyers, and Friday's surprise fall in US payrolls added to worries about demand. Gas was weaker too. US natural gas futures slipped on mild weather forecasts, and European TTF fell about 5% on the day. Hence, as long as supply keeps flowing without a major disruption, analysts see limited upside for now.",
+  "Ultimately, the week is busy. The Fed decides on rates on Wednesday (early Thursday in Singapore), alongside the EIA's weekly oil stocks, followed by US inflation on Thursday and the IEA's Oil Market Report on Friday, which will show whether the surplus view still holds."
  ],
  "sources": [
   {
-   "title": "Rigzone (Bloomberg): Oil Ends Week Lower Amid Market Slump",
-   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article"
+   "title": "Oil Falls as Supply Recovery Outweighs Attacks (Rigzone/Bloomberg)",
+   "url": "https://www.rigzone.com/news/wire/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article/"
   },
   {
-   "title": "US Bureau of Labor Statistics: Employment Situation, November 2026",
-   "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+   "title": "Oil Settles Down Almost 2% on Mixed Supply Outlook (Reuters via Longbridge)",
+   "url": "https://longbridge.com/en/news/307996841"
   },
   {
-   "title": "First Trust: Nonfarm payrolls declined 6,000 in November",
-   "url": "https://www.ftportfolios.com/Commentary/EconomicResearch/2026/12/4/nonfarm-payrolls-declined-6,000-in-november"
-  },
-  {
-   "title": "Mansfield Energy: Week in Review",
-   "url": "https://mansfield.energy/2026/12/04/week-in-review-u-s-supply-growth-weighs-on-global-oil-prices/"
+   "title": "Physical Natural Gas Prices Recover as Bargain Hunting, LNG Strength Lend Support (NGI)",
+   "url": "https://naturalgasintel.com/news/physical-natural-gas-prices-recover-as-bargain-hunting-lng-strength-lend-support"
   }
  ]
 }

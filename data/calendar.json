@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "events": [
   {
    "series": "cncpi",
@@ -42,6 +42,14 @@
    "source": "EIA",
    "url": "https://ir.eia.gov/ngs/schedule.html",
    "at": "2026-12-10T15:30:00Z"
+  },
+  {
+   "series": "iea",
+   "title": "IEA Oil Market Report",
+   "why": "The IEA's monthly read on world oil demand and supply, which often shifts views on how tight the market is",
+   "source": "International Energy Agency",
+   "url": "https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr",
+   "at": "2026-12-11T09:00:00Z"
   },
   {
    "series": "cnact",

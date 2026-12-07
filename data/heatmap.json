@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "countries": [
   {
    "id": "840",
@@ -31,13 +31,6 @@
      "source": "Global Times",
      "url": "https://www.globaltimes.cn/page/202611/1375316.shtml",
      "date": "2026-11-30"
-    },
-    {
-     "headline": "October retail sales grew just 0.4% and fixed-asset investment fell 8.1% in the first ten months, though industrial output rose 4.8%",
-     "score": -0.4,
-     "source": "National Bureau of Statistics of China",
-     "url": "https://www.stats.gov.cn/english/PressRelease//202611/t20261116_1965843.html",
-     "date": "2026-11-16"
     }
    ]
   },
@@ -51,13 +44,6 @@
      "source": "The Japan Times",
      "url": "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/",
      "date": "2026-11-27"
-    },
-    {
-     "headline": "The economy unexpectedly shrank an annualised 0.1% in Q3 as high living costs hit consumption and energy imports rose",
-     "score": -0.4,
-     "source": "Reuters via The Star",
-     "url": "https://www.thestar.com.my/business/business-news/2026/11/16/japan039s-economy-unexpectedly-shrinks-in-july-september-as-consumption-falters",
-     "date": "2026-11-16"
     }
    ]
   },
@@ -71,13 +57,6 @@
      "source": "Destatis",
      "url": "https://www.destatis.de/EN/Press/2026/11/PE26_409_811.html",
      "date": "2026-11-25"
-    },
-    {
-     "headline": "The Bundesbank expects growth to pick up in the fourth quarter",
-     "score": 0.3,
-     "source": "Deutsche Bundesbank",
-     "url": "https://www.bundesbank.de/en/tasks/topics/moderate-growth-for-the-german-economy-1016734",
-     "date": "2026-11-19"
     }
    ]
   },
@@ -139,13 +118,6 @@
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/economy/2026/11/26/south-koreas-central-bank-hikes-interest-rates-raises-gdp-growth-forecast",
      "date": "2026-11-26"
-    },
-    {
-     "headline": "Exports so far this year passed US$1 trillion for the first time, with chip exports in January to October at 2.9 times the same period last year",
-     "score": 0.8,
-     "source": "Kyunghyang Shinmun",
-     "url": "https://www.khan.co.kr/en/article/202611191434007",
-     "date": "2026-11-19"
     }
    ]
   },
@@ -217,28 +189,15 @@
    ]
   },
   {
-   "id": "360",
-   "name": "Indonesia",
-   "items": [
-    {
-     "headline": "Bank Indonesia raised its policy rate 25 bp to 6.00% to support the rupiah, which was at 18,245 per dollar",
-     "score": -0.3,
-     "source": "Bank Indonesia",
-     "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6.00-percent-Strengthening-Stability,-Supporting-Economic-Growth.aspx",
-     "date": "2026-11-18"
-    }
-   ]
-  },
-  {
    "id": "826",
    "name": "United Kingdom",
    "items": [
     {
-     "headline": "Inflation edged up to 3.6% in October as diesel hit a record high, with energy bills forecast to rise 26% in January",
-     "score": -0.4,
-     "source": "ITV News",
-     "url": "https://www.itv.com/news/2026-11-18/uk-inflation-rises-to-36-and-britain-faces-another-squeeze-on-living-standard",
-     "date": "2026-11-18"
+     "headline": "The OECD and the British Chambers of Commerce both raised their 2026 growth forecasts to 1.6%, but see inflation peaking at around 4.5% to 4.7% next year",
+     "score": -0.1,
+     "source": "British Chambers of Commerce",
+     "url": "https://www.britishchambers.org.uk/news/2026/12/economic-forecast-growth-to-fade-after-stronger-2026/",
+     "date": "2026-12-04"
     }
    ]
   }
