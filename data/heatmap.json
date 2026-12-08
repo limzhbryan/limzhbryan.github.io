@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "countries": [
   {
    "id": "840",
@@ -26,6 +26,13 @@
    "name": "China",
    "items": [
     {
+     "headline": "Crude imports jumped to 50.31 million tonnes in November, the highest daily rate since February, as refiners rebuilt stocks",
+     "score": 0.3,
+     "source": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+     "date": "2026-12-08"
+    },
+    {
      "headline": "The official factory PMI edged up to 49.4 in November from 49.3, a second month of contraction, as production picked up but new orders stayed flat",
      "score": -0.2,
      "source": "Global Times",
@@ -38,6 +45,13 @@
    "id": "392",
    "name": "Japan",
    "items": [
+    {
+     "headline": "Q3 GDP was revised down to an annualised 0.8% contraction from 0.1%, worse than expected, as weaker exports dragged on growth",
+     "score": -0.5,
+     "source": "Reuters via Finwire",
+     "url": "https://finwire.io/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction",
+     "date": "2026-12-08"
+    },
     {
      "headline": "Tokyo core inflation rose to 2.9% in November from 2.6% in October, keeping pressure on the BOJ",
      "score": -0.1,
