@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "events": [
-  {
-   "series": "cncpi",
-   "title": "China Inflation (CPI and PPI)",
-   "why": "Factory-gate and consumer prices give a read on demand in the world's largest commodity buyer",
-   "source": "National Bureau of Statistics of China",
-   "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-   "at": "2026-12-09T01:30:00Z"
-  },
-  {
-   "series": "eia",
-   "title": "US Weekly Oil Stocks",
-   "why": "Shows whether US crude, petrol and diesel stocks built or drew last week, which often moves oil prices on the day",
-   "source": "EIA",
-   "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-   "at": "2026-12-09T15:30:00Z"
-  },
-  {
-   "series": "fomc",
-   "title": "US Federal Reserve Decision",
-   "why": "US interest rates move the dollar, and a stronger dollar usually weighs on commodity prices",
-   "source": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "at": "2026-12-09T19:00:00Z",
-   "note": "Two-day meeting, 8–9 Dec (US time)"
-  },
   {
    "series": "uscpi",
    "title": "US Inflation (CPI)",

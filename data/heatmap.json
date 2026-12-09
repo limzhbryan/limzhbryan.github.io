@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "countries": [
   {
    "id": "840",
    "name": "United States",
    "items": [
+    {
+     "headline": "The Fed raised rates by a quarter point to 4.00% to 4.25%, as widely expected, and signalled more increases next year",
+     "score": -0.2,
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "date": "2026-12-09"
+    },
     {
      "headline": "Employers cut 6,000 jobs in November, far below the expected gain of about 90,000, although unemployment dipped to 4.0%",
      "score": -0.5,
