@@ -1,23 +1,23 @@
 {
- "date": "2026-12-10",
- "headline": "US Gas Jumps to a Ten-Month High While Oil Drifts in Thin Trading",
+ "date": "2026-12-11",
+ "headline": "Oil Slumps to Its Lowest Since August as Hopes of Iran De-escalation Build",
  "paragraphs": [
-  "Oil drifted on Thursday in thin trading ahead of year-end, as a stronger dollar and a comfortable supply outlook offset further attacks on shipping around the Gulf. The dollar index rose about 1% on the day after US inflation held at 3.7% in November, in line with forecasts, with core inflation at 2.9%. Hence markets now expect the Fed to keep raising rates, which tends to weigh on commodities priced in dollars.",
-  "The bigger move was in US gas. Futures jumped to a ten-month high as near-record flows to LNG export plants and colder forecasts pushed traders to cover short positions, even though the weekly storage draw came in smaller than expected. Furthermore, with LNG feedgas on track for a December record, US gas looks tighter heading into the heart of winter.",
-  "Ultimately, Friday's IEA Oil Market Report is the next test of the surplus view, followed by China's November activity data on Tuesday."
+  "Oil had its worst day in weeks on Friday. Brent fell about 6% to settle near US$85 a barrel, its lowest since August, and both Brent and WTI lost more than 7% over the week. The trigger was a growing sense that the Middle East conflict may be winding down. The US House voted 213 to 208 to curb military action against Iran, and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's leader. Furthermore, Gulf exports have been recovering, rising to 25.2 million barrels a day in the first week of December from 20.4 million in November, according to Goldman Sachs.",
+  "The IEA's monthly report, out the same day, did little to stop the slide. It cut its 2027 surplus forecast to 2.5 million barrels a day from 3.8 million, as supply forecasts were lowered, but a surplus is still a surplus. Hence, as one analyst put it, markets are pricing in the possibility of peace, not peace itself, so headlines from the Gulf can still move prices sharply either way. US gas held near US$4.",
+  "Ultimately, next week brings China's November activity data on Tuesday, the EIA's weekly oil stocks on Wednesday, and rate decisions from the ECB, the Bank of England and the Bank of Japan from Thursday."
  ],
  "sources": [
   {
-   "title": "Oil Drifts in Thin Trading (Rigzone/Bloomberg)",
-   "url": "https://www.rigzone.com/news/oil_drifts_in_thin_trading-10-dec-2026-185288-article"
+   "title": "Closing the Week: Oil Prices Plunge on Iran Peace Hopes (EnergyNow)",
+   "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
   },
   {
-   "title": "US Natgas Prices Hit 10-Month High as LNG Flows, Demand Rise (Reuters via BOE Report)",
-   "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/"
+   "title": "Brent Crude Falls 7% to $84 as Peace Hopes Outrun Gulf Risks (Trading and Investment News)",
+   "url": "https://www.tradingandinvestmentnews.co.uk/brent-crude-falls-7-peace-hopes/"
   },
   {
-   "title": "U.S. Inflation Eased in November as Energy Costs Drop (CBS News)",
-   "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+   "title": "World Oil Market to See Smaller Surplus in 2027, IEA Says (Reuters via BNN Bloomberg)",
+   "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/"
   }
  ]
 }

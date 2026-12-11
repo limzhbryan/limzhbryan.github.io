@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "countries": [
   {
    "id": "840",
@@ -172,6 +172,13 @@
    "id": "364",
    "name": "Iran",
    "items": [
+    {
+     "headline": "The US House voted 213 to 208 to curb military action against Iran, raising hopes that the conflict may de-escalate",
+     "score": 0.3,
+     "source": "Startup Fortune, citing Reuters",
+     "url": "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/",
+     "date": "2026-12-11"
+    },
     {
      "headline": "The rial fell to a fresh record low after new US sanctions",
      "score": -0.9,
