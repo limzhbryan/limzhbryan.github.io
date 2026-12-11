@@ -1,42 +1,42 @@
 {
- "headline": "US Crude Stocks Rise for a Fourth Week as Refiners Run Hard, but Diesel Is Still Below Normal",
- "date": "2026-12-04",
+ "headline": "US Crude, Gasoline and Diesel Stocks All Build by More Than Expected as Refiners Keep Running Hard",
+ "date": "2026-12-11",
  "paragraphs": [
-  "US refineries ran at 97.8% of their capacity in the week to 27 Nov, slightly higher than the 97.5% the week before, so refiners are still working close to flat out. Even so, commercial crude stocks rose by 3.3 million barrels to 422.2 million barrels. That is the fourth weekly build in a row and a much bigger one than analysts had expected, and it leaves crude stocks about 2% below the five-year average. Cushing, the delivery point for WTI futures, fell by 0.59 million barrels.",
-  "What about the products? Gasoline stocks rose by 1.1 million barrels to 218.8 million barrels and are about 2% above the five-year average, so the US still looks well supplied there. Distillates, which include diesel and heating oil, rose by 1.2 million barrels to 106.8 million barrels. That is a second weekly build, but they are still about 8% below the five-year average. Hence, diesel remains the tight part of the US barrel, even with refineries running this hard.",
-  "In Singapore, the latest Enterprise Singapore figures we could confirm are still for the week to 18 Nov. In that week, total onshore oil product stocks fell by 1.1% to 39.93 million barrels, while residual fuel oil rose by 6.5% to 20.81 million barrels, so the table below keeps those numbers until newer ones can be checked.",
-  "Ultimately, the picture this week is more crude but still not enough diesel. If crude keeps building while diesel stays below normal, refiners will likely keep their runs high to take advantage of strong diesel margins. What should we watch next week? Whether the run of US crude builds continues, and whether distillate stocks keep rebuilding as winter demand picks up."
+  "US commercial crude stocks rose by 2.4 million barrels to 424.6 million barrels in the week to 4 Dec, well above the 1.3 million barrels analysts had expected. Refineries ran at 97.7% of capacity, a touch lower than the 97.8% the week before, so they are still working close to flat out. Cushing, the delivery point for WTI futures, fell by 530,000 barrels.",
+  "The bigger surprise was in the products. Gasoline stocks rose by 4.4 million barrels to 223.2 million barrels, against an expected 1.7 million. Distillates, which include diesel and heating oil, jumped by 5.9 million barrels to 112.7 million barrels, roughly three times the 1.9 million build analysts had pencilled in. That is a third weekly build in a row for distillates, so the diesel tightness we flagged earlier is easing quickly.",
+  "In Singapore, the latest Enterprise Singapore figures we could confirm from two sources are still for the week to 18 Nov, so the table below keeps those numbers for now.",
+  "Ultimately, the US barrel looks well supplied heading into winter, with crude, gasoline and diesel all building at the same time. What should we watch next week? Whether refiners start to trim runs from these very high levels, and whether colder weather finally pulls heating oil stocks back down."
  ],
  "table": [
   {
    "name": "US commercial crude",
-   "level": "422.2 mb",
-   "change": "+3.3 mb",
-   "avg": "430.5 mb"
+   "level": "424.6 mb",
+   "change": "+2.4 mb",
+   "avg": "–"
   },
   {
    "name": "Cushing",
-   "level": "25.0 mb",
-   "change": "−0.6 mb",
-   "avg": "25.2 mb"
+   "level": "–",
+   "change": "−0.5 mb",
+   "avg": "–"
   },
   {
    "name": "US gasoline",
-   "level": "218.8 mb",
-   "change": "+1.1 mb",
-   "avg": "215.3 mb"
+   "level": "223.2 mb",
+   "change": "+4.4 mb",
+   "avg": "–"
   },
   {
    "name": "US distillates",
-   "level": "106.8 mb",
-   "change": "+1.2 mb",
-   "avg": "115.9 mb"
+   "level": "112.7 mb",
+   "change": "+5.9 mb",
+   "avg": "–"
   },
   {
    "name": "US refinery runs",
-   "level": "97.8%",
-   "change": "+0.3 pts",
-   "avg": "92.2%"
+   "level": "97.7%",
+   "change": "−0.1 pts",
+   "avg": "–"
   },
   {
    "name": "Singapore light distillates",
@@ -63,7 +63,7 @@
    "avg": "–"
   }
  ],
- "period": "US week to 27 Nov, Singapore week to 18 Nov · mb = million barrels",
+ "period": "US week to 4 Dec, Singapore week to 18 Nov · mb = million barrels",
  "sources": [
   {
    "title": "EIA Weekly Petroleum Status Report",
@@ -71,18 +71,18 @@
   },
   {
    "title": "Reuters via BOE Report",
-   "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4/"
-  },
-  {
-   "title": "Oil & Gas Journal",
-   "url": "https://www.ogj.com/general-interest/economics-markets/news/55422602/eia-us-crude-oil-inventories-up-33-million-bbl"
-  },
-  {
-   "title": "Reuters via Baird Maritime",
-   "url": "https://www.bairdmaritime.com/shipping/tankers/singapore-oil-inventories-ease-to-two-week-lows-while-residual-fuel-stocks-climb"
+   "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/"
   },
   {
    "title": "ENGINE",
+   "url": "https://www.engine.online/news/eia-reports-a-rise-in-us-crude-oil-stocks-8548"
+  },
+  {
+   "title": "Reuters via Baird Maritime (Singapore, week to 18 Nov)",
+   "url": "https://www.bairdmaritime.com/shipping/tankers/singapore-oil-inventories-ease-to-two-week-lows-while-residual-fuel-stocks-climb"
+  },
+  {
+   "title": "ENGINE (Singapore)",
    "url": "https://www.engine.online/news/singapore-fuel-oil-inventories-rise-9-pc-this-month-84a9"
   }
  ],
