@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "countries": [
   {
    "id": "840",
@@ -32,6 +32,13 @@
    "id": "156",
    "name": "China",
    "items": [
+    {
+     "headline": "Industrial output growth slowed to 4.6% in November and retail sales rose just 0.5%, while fixed-asset investment fell 8.9% in the first eleven months",
+     "score": -0.4,
+     "source": "Global Times, citing the National Bureau of Statistics",
+     "url": "https://www.globaltimes.cn/page/202612/1376277.shtml",
+     "date": "2026-12-15"
+    },
     {
      "headline": "Crude imports jumped to 50.31 million tonnes in November, the highest daily rate since February, as refiners rebuilt stocks",
      "score": 0.3,

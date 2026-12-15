@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "events": [
-  {
-   "series": "cnact",
-   "title": "China Industrial Output and Activity",
-   "why": "Factory output and investment show how much steel, copper and energy China is likely to need",
-   "source": "National Bureau of Statistics of China",
-   "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-   "at": "2026-12-15T02:00:00Z",
-   "note": "November data"
-  },
   {
    "series": "eia",
    "title": "US Weekly Oil Stocks",
