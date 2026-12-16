@@ -1,23 +1,23 @@
 {
- "date": "2026-12-15",
- "headline": "Brent Falls to Its Lowest Close Since Early August as Demand Worries Outweigh Shipping Threats",
+ "date": "2026-12-16",
+ "headline": "Oil Rebounds From Four-Month Lows on a Surprise US Crude Draw and Fresh Tanker Attacks",
  "paragraphs": [
-  "Oil extended its slide on Tuesday. Brent for February fell 1.9% to settle at US$83.17 a barrel and WTI for January dropped 1.9% to US$76.08, the lowest closes for both since early August. The market is increasingly focused on the prospect that oil inventories will build next year, in line with the IEA's forecast of a surplus in 2027.",
-  "Furthermore, China gave little comfort on demand. Industrial output growth slowed to 4.6% in November from 4.8% in October, retail sales grew just 0.5%, and fixed-asset investment fell 8.9% in the first eleven months of the year. However, the risks in the Gulf have not gone away: further attacks on tankers were reported around the Strait of Hormuz and Oman, so the downside may be limited if shipping is disrupted again.",
-  "Ultimately, the EIA's weekly oil stocks on Wednesday come next, followed by rate decisions from the ECB and the Bank of England on Thursday and the Bank of Japan on Friday."
+  "Oil bounced back strongly on Wednesday. Brent jumped more than 3% to settle above US$86 a barrel and WTI rose about 3% to above US$78, recovering from the four-month lows of the previous session. The EIA reported that US commercial crude stocks fell 2.1 million barrels to 422.5 million in the week to 11 December, when analysts had expected a small rise. Gasoline stocks, however, rose again.",
+  "Furthermore, attacks on tankers in the Gulf picked up, including drone strikes on vessels loading near Iraq's Basra port, which reminded the market that supply from the region is still exposed. However, gains were capped by the same worries that drove last week's sell-off: weak demand and the IEA's forecast of a surplus in 2027. Hence, the market looks stuck in a range, with each new attack lifting prices only for surplus fears to pull them back.",
+  "Ultimately, the next tests are the rate decisions from the ECB and the Bank of England on Thursday and the Bank of Japan on Friday, alongside the EIA's weekly gas storage report on Thursday."
  ],
  "sources": [
   {
-   "title": "Oil Prices Fall to Four-Month Low as Demand Worries Outweigh Shipping Threats (Reuters via Yahoo Finance)",
-   "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html"
+   "title": "Oil Settles 3% Higher on Surprise US Crude Draw, Middle East Tanker Attacks (Reuters via AOL)",
+   "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
   },
   {
-   "title": "Oil Price Today: Brent Hits Lowest Since Early August as Surplus Fears Bite (Invezz)",
-   "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+   "title": "US Crude Stocks Fall, Gasoline and Distillate Inventories Rise, EIA Says (Reuters via BOE Report)",
+   "url": "https://boereport.com/2026/12/16/us-crude-stocks-fall-gasoline-and-distillate-inventories-rise-eia-says-5/"
   },
   {
-   "title": "China's Retail Sales and Industrial Output in First 11 Months of 2026: NBS (Global Times)",
-   "url": "https://www.globaltimes.cn/page/202612/1376277.shtml"
+   "title": "WTI Jumps Over 3% on Middle East Tanker Attacks, US Crude Inventories Fall (FXStreet)",
+   "url": "https://www.fxstreet.com/news/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806"
   }
  ]
 }
