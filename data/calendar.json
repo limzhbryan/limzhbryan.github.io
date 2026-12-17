@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
-  {
-   "series": "ecb",
-   "title": "European Central Bank Decision",
-   "why": "Sets euro-area interest rates, which moves the euro against the dollar and European demand",
-   "source": "European Central Bank",
-   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-   "date": "2026-12-17",
-   "note": "Two-day meeting, 16–17 Dec, followed by a press conference"
-  },
-  {
-   "series": "boe",
-   "title": "Bank of England Decision",
-   "why": "Sets UK interest rates, which moves sterling and matters for London's oil and gas trading hub",
-   "source": "Bank of England",
-   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
-   "at": "2026-12-17T12:00:00Z"
-  },
-  {
-   "series": "ngstor",
-   "title": "US Weekly Gas Storage",
-   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
-   "source": "EIA",
-   "url": "https://ir.eia.gov/ngs/schedule.html",
-   "at": "2026-12-17T15:30:00Z"
-  },
   {
    "series": "boj",
    "title": "Bank of Japan Decision",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "countries": [
   {
    "id": "840",
@@ -79,6 +79,13 @@
    "id": "276",
    "name": "Germany",
    "items": [
+    {
+     "headline": "The ECB raised its deposit rate by a quarter point to 2.75%, as widely expected",
+     "score": -0.1,
+     "source": "PiQ Markets",
+     "url": "https://piqmarkets.com/story/ecb-raises-rates-25-basis-points-to-2-75-deposit-rate",
+     "date": "2026-12-17"
+    },
     {
      "headline": "Q3 growth was revised down to 0.1% as exports fell 1.0% and equipment investment dropped 3.5%",
      "score": -0.3,
@@ -227,6 +234,13 @@
    "id": "826",
    "name": "United Kingdom",
    "items": [
+    {
+     "headline": "The Bank of England unexpectedly held rates at 4% in a 5 to 4 vote, when most economists had expected a rise",
+     "score": 0.3,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+     "date": "2026-12-17"
+    },
     {
      "headline": "The OECD and the British Chambers of Commerce both raised their 2026 growth forecasts to 1.6%, but see inflation peaking at around 4.5% to 4.7% next year",
      "score": -0.1,
