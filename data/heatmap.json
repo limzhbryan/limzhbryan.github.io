@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "countries": [
   {
    "id": "840",
@@ -59,6 +59,13 @@
    "id": "392",
    "name": "Japan",
    "items": [
+    {
+     "headline": "The Bank of Japan raised its policy rate to 1.5%, a 31-year high, in a widely expected 7 to 2 vote",
+     "score": -0.1,
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+     "date": "2026-12-18"
+    },
     {
      "headline": "Q3 GDP was revised down to an annualised 0.8% contraction from 0.1%, worse than expected, as weaker exports dragged on growth",
      "score": -0.5,

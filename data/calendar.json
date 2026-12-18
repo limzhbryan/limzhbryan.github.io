@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "events": [
-  {
-   "series": "boj",
-   "title": "Bank of Japan Decision",
-   "why": "Moves the yen, and Japan is one of the largest buyers of LNG and crude",
-   "source": "Bank of Japan",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-   "date": "2026-12-18",
-   "note": "Two-day meeting, 17–18 Dec"
-  },
   {
    "series": "sgcpi",
    "title": "Singapore Inflation (CPI)",
