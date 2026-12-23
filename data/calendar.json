@@ -1,41 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
-  {
-   "series": "sgcpi",
-   "title": "Singapore Inflation (CPI)",
-   "why": "Shows how prices, including transport and energy costs, are moving in Singapore",
-   "source": "Monetary Authority of Singapore",
-   "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
-   "date": "2026-12-23",
-   "note": "November data"
-  },
-  {
-   "series": "uspce",
-   "title": "US PCE Inflation",
-   "why": "The Fed's preferred inflation measure, so it feeds straight into rate expectations and the dollar",
-   "source": "US Bureau of Economic Analysis",
-   "url": "https://www.bea.gov/news/schedule",
-   "at": "2026-12-23T13:30:00Z",
-   "note": "November data"
-  },
-  {
-   "series": "usgdp",
-   "title": "US GDP",
-   "why": "Shows how fast the world's largest oil consumer is growing, and hence how strong fuel demand is likely to be",
-   "source": "US Bureau of Economic Analysis",
-   "url": "https://www.bea.gov/news/schedule",
-   "at": "2026-12-23T13:30:00Z",
-   "note": "Third estimate, Q3 2026"
-  },
-  {
-   "series": "eia",
-   "title": "US Weekly Oil Stocks",
-   "why": "Shows whether US crude, petrol and diesel stocks built or drew last week, which often moves oil prices on the day",
-   "source": "EIA",
-   "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-   "at": "2026-12-23T15:30:00Z"
-  },
   {
    "series": "ngstor",
    "title": "US Weekly Gas Storage",

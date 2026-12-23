@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "countries": [
   {
    "id": "840",
    "name": "United States",
    "items": [
+    {
+     "headline": "PCE inflation rose to 3.8% in November, slightly above the 3.7% expected, with core PCE up to 3.4%",
+     "score": -0.2,
+     "source": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
+     "date": "2026-12-23"
+    },
     {
      "headline": "Inflation held at 3.7% in November, in line with forecasts, as petrol prices fell, with core inflation at 2.9%",
      "score": 0.0,
@@ -18,13 +25,6 @@
      "source": "StockAnalysis",
      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
      "date": "2026-12-09"
-    },
-    {
-     "headline": "Employers cut 6,000 jobs in November, far below the expected gain of about 90,000, although unemployment dipped to 4.0%",
-     "score": -0.5,
-     "source": "US Bureau of Labor Statistics",
-     "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-     "date": "2026-12-04"
     }
    ]
   },

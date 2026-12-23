@@ -1,23 +1,27 @@
 {
- "date": "2026-12-22",
- "headline": "Oil Jumps More Than 3% to a Three-Week High as Attacks Spread Beyond Hormuz",
+ "date": "2026-12-23",
+ "headline": "Oil Gives Back Tuesday's Gains as Trump Plays Down New Iran Strikes and US Crude Stocks Rise",
  "paragraphs": [
-  "Oil rallied sharply on Tuesday. Brent for February settled at US$93.90 a barrel, up 3.6%, while WTI for February rose 3.3% to US$84.34. Brent closed at its highest level in about three weeks, and thin pre-holiday trading likely amplified the move.",
-  "The main driver was a widening of the attacks on shipping. Iran said four more tankers caught fire, and attacks reached waters off the Omani and Emirati coasts, beyond the Strait of Hormuz itself. Furthermore, Yemen's Houthis claimed strikes on Saudi energy sites, including the Uthmaniyah gas plant and Jazan port, although these claims have not been independently confirmed. Hence, the risk premium that the market had been reluctant to pay on Monday was rebuilt quickly.",
-  "Ultimately, the next test is whether the attacks actually cut physical flows. US PCE inflation and GDP data, along with the weekly EIA inventory report, are due on Wednesday."
+  "Oil reversed sharply on Wednesday, erasing almost all of Tuesday's rally. Brent for February fell more than 3% to settle just above US$90 a barrel, while WTI for February also dropped more than 3% to about US$81.",
+  "The main trigger was President Trump saying he had no immediate plans for further military action against Iran, which took some of the risk premium out of prices. Furthermore, the EIA reported an unexpected 828,000-barrel rise in US commercial crude stocks to 423.3 million barrels, against forecasts of a draw, while distillate stocks rose 1.7 million barrels. However, attacks on tankers have not stopped, so the market may stay jumpy over the holidays.",
+  "On the macro side, US headline PCE inflation was 3.8% in November, slightly above the 3.7% expected, and core PCE rose to 3.4%. Hence, the case for another Fed rate rise in January looks stronger. Ultimately, with thin holiday trading, weekly US gas storage data are the next release to watch."
  ],
  "sources": [
   {
-   "title": "Brent Settles at $93.90 and WTI at $84.34 as Tanker Attacks Widen (The Circuitry)",
-   "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"
+   "title": "Brent Crude Falls $3.25 to Settle at $90.65 a Barrel (House of Saud)",
+   "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
   },
   {
-   "title": "Brent Climbed Above $93 as the Houthis Claimed Strikes on Saudi Energy Sites (FinancialMarkets.com)",
-   "url": "https://www.financialmarkets.com/article/brent-climbed-above-93-as-the-houthis-claimed-strikes-on-saudi-energy-sites-riya"
+   "title": "EIA Says US Crude Stocks, Gasoline and Distillate Inventories Rise (Reuters via BOE Report)",
+   "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
   },
   {
-   "title": "Oil Jumps Nearly 3% on Reports of Attacks on Saudi Energy Facilities (Bloomingbit)",
-   "url": "https://en.bloomingbit.io/feed/news/127140"
+   "title": "Oil Price Today: Brent Holds Near $91 at Midday (Invezz)",
+   "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+  },
+  {
+   "title": "November PCE: Fed's Preferred Inflation Gauge Remained Elevated (Fox Business)",
+   "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
   }
  ]
 }
