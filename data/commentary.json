@@ -1,19 +1,23 @@
 {
- "date": "2026-12-29",
- "headline": "Oil Falls for a Second Day as Fresh Hormuz Attacks Fail to Hold Early Gains",
+ "date": "2026-12-30",
+ "headline": "Oil Drops About 3% as a Surprise US Crude Build Outweighs Fresh Attacks",
  "paragraphs": [
-  "Oil slipped again on Tuesday. Brent for February rose by about 1% in early trading but reversed to settle down about 1%, just below US$90 a barrel, while WTI for February also fell about 1% to around US$79.",
-  "The early rise came on renewed attacks on shipping in and around the Strait of Hormuz. However, the market has grown used to these headlines, and with no clear sign of lost barrels, the gains did not last. Diplomacy is not helping either, with Tehran still refusing to negotiate unless sanctions are lifted and the US naval blockade ends. Hence, prices are drifting lower in thin year-end trading, with the risk premium fading slowly rather than collapsing.",
-  "Ultimately, the weekly EIA oil inventory report on Wednesday 30 December is the next main release to watch, and the February Brent contract is also nearing expiry, which may add some noise to prices."
+  "Oil fell sharply on Wednesday. Brent for February, on its last trading day, dropped 2.6% to settle at US$87.03 a barrel, while WTI for February fell 3.3% to US$76.36, a third straight daily loss for both.",
+  "The main driver was US inventory data. The EIA reported that commercial crude stocks rose by about 5 million barrels to 428.3 million barrels in the week to 25 Dec, when analysts had expected a draw, as refiners processed less crude. Furthermore, fresh reports of attacks on tankers near Hormuz and on Saudi Arabia's Red Sea coast did little to lift prices, since Middle East exports appear to be flowing at relatively healthy levels. Hence, the focus is shifting back towards rising stocks and the expected surplus in 2027.",
+  "Ultimately, trading should stay thin over the New Year holiday. The next weekly EIA oil inventory report is due on Wednesday 6 January."
  ],
  "sources": [
   {
-   "title": "Brent Settles at $89.37 and WTI at $78.93 as Hormuz Attacks Fail to Lift Oil (The Circuitry)",
-   "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+   "title": "Brent Settles at $87.03 and WTI at $76.36 as a US Stock Build Hits Oil (The Circuitry)",
+   "url": "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
   },
   {
-   "title": "Why Oil Prices Are Rising Despite Forecasts of Cheaper Crude in 2027 (Invezz)",
-   "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+   "title": "US Crude Falls 3.3% to $76.36 After Surprise 5M-Barrel Rise in Stockpiles (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
+  },
+  {
+   "title": "Oil Falls 3% as Brent Nears $87, US Crude Stocks Rise (FX Broker Trust)",
+   "url": "https://www.fxbrokertrust.com/insights/oil-falls-3-as-brent-nears-87-us-crude-stocks-rise"
   }
  ]
 }
