@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
-  {
-   "series": "cnpmi",
-   "title": "China Factory PMI",
-   "why": "The earliest monthly signal of whether China's factories are growing or shrinking",
-   "source": "National Bureau of Statistics of China",
-   "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-   "at": "2026-12-31T01:30:00Z",
-   "note": "December data"
-  },
-  {
-   "series": "ngstor",
-   "title": "US Weekly Gas Storage",
-   "why": "Shows how much gas went into or out of US storage last week, the main weekly driver of Henry Hub and, through it, US LNG export costs",
-   "source": "EIA",
-   "url": "https://ir.eia.gov/ngs/schedule.html",
-   "at": "2026-12-31T15:30:00Z"
-  },
   {
    "series": "eia",
    "title": "US Weekly Oil Stocks",

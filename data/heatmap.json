@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "countries": [
   {
    "id": "840",
@@ -33,6 +33,13 @@
    "name": "China",
    "items": [
     {
+     "headline": "The official factory PMI edged up to 49.5 in December, in line with expectations, but stayed in contraction for a third month",
+     "score": -0.1,
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+     "date": "2026-12-31"
+    },
+    {
      "headline": "Industrial output growth slowed to 4.6% in November and retail sales rose just 0.5%, while fixed-asset investment fell 8.9% in the first eleven months",
      "score": -0.4,
      "source": "Global Times, citing the National Bureau of Statistics",
@@ -45,13 +52,6 @@
      "source": "Reuters via Business Recorder",
      "url": "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
      "date": "2026-12-08"
-    },
-    {
-     "headline": "The official factory PMI edged up to 49.4 in November from 49.3, a second month of contraction, as production picked up but new orders stayed flat",
-     "score": -0.2,
-     "source": "Global Times",
-     "url": "https://www.globaltimes.cn/page/202611/1375316.shtml",
-     "date": "2026-11-30"
     }
    ]
   },
