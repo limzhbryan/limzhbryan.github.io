@@ -1,41 +1,41 @@
 {
- "headline": "US Crude Stocks Build Unexpectedly as Refiners Run Harder, While Distillates Climb",
- "date": "2026-12-24",
+ "headline": "US Crude and Diesel Stocks Jump Over Christmas as Refiners Ease Off",
+ "date": "2026-12-31",
  "paragraphs": [
-  "US commercial crude stocks rose by 0.8 million barrels to 423.3 million barrels in the week to 18 Dec, when analysts had expected a draw, as imports picked up. Refineries ran harder, with utilisation up 1.3 percentage points to 98.2%. Cushing, the delivery point for WTI futures, rose by 1.2 million barrels.",
-  "On products, gasoline stocks rose by 0.9 million barrels to 227.2 million barrels, a smaller build than expected after two large ones. Distillates, which include diesel and heating oil, rose by 1.7 million barrels to 115.0 million barrels, more than analysts had pencilled in. Hence, with refiners running this hard, product stocks are still edging up.",
+  "US commercial crude stocks rose by 5 million barrels to 428.3 million barrels in the week to 25 Dec, when analysts polled by Reuters had expected a 2.1 million-barrel draw. It was the second build in a row. Refiners eased off slightly, with utilisation down 0.9 percentage points to 97.3%, and crude exports fell by 85,000 barrels a day. Cushing, the delivery point for WTI futures, was little changed, down 39,000 barrels.",
+  "Products went in opposite directions. Distillates, which include diesel and heating oil, jumped by 4.4 million barrels to 119.4 million barrels, well above the 2.6 million-barrel rise expected. However, gasoline stocks fell by about 0.5 million barrels to 226.8 million barrels, when a build of 3.3 million barrels had been expected.",
   "In Singapore, the latest weekly figures we could confirm from two sources are still those for the week to 9 Dec, with residual fuel oil at 21.68 million barrels and middle distillates at 8.79 million barrels.",
-  "Ultimately, the crude build together with Cushing's rise points to a slightly looser US balance heading into the new year. What should we watch next week? Whether refiners hold runs near these levels over the holidays, and whether imports stay high."
+  "Ultimately, two crude builds in a row and a large rise in diesel stocks point to a looser US market going into 2027, which fits the wider talk of a surplus next year. What should we watch next week? Whether crude keeps building once holiday effects fade, and whether diesel stocks keep climbing through the heating season."
  ],
  "table": [
   {
    "name": "US commercial crude",
-   "level": "423.3 mb",
-   "change": "+0.8 mb",
+   "level": "428.3 mb",
+   "change": "+5.0 mb",
    "avg": "–"
   },
   {
    "name": "Cushing",
    "level": "–",
-   "change": "+1.2 mb",
+   "change": "−0.04 mb",
    "avg": "–"
   },
   {
    "name": "US gasoline",
-   "level": "227.2 mb",
-   "change": "+0.9 mb",
+   "level": "226.8 mb",
+   "change": "−0.5 mb",
    "avg": "–"
   },
   {
    "name": "US distillates",
-   "level": "115.0 mb",
-   "change": "+1.7 mb",
+   "level": "119.4 mb",
+   "change": "+4.4 mb",
    "avg": "–"
   },
   {
    "name": "US refinery runs",
-   "level": "98.2%",
-   "change": "+1.3 pts",
+   "level": "97.3%",
+   "change": "−0.9 pts",
    "avg": "–"
   },
   {
@@ -63,19 +63,19 @@
    "avg": "–"
   }
  ],
- "period": "US week to 18 Dec, Singapore week to 9 Dec · mb = million barrels",
+ "period": "US week to 25 Dec, Singapore week to 9 Dec · mb = million barrels",
  "sources": [
   {
    "title": "EIA Weekly Petroleum Status Report",
    "url": "https://www.eia.gov/petroleum/supply/weekly/"
   },
   {
-   "title": "EIA Says US Crude Stocks, Gasoline and Distillate Inventories Rise (Reuters via BOE Report)",
-   "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
+   "title": "US Crude Stocks and Distillate Inventories Rise, Gasoline Inventories Fall (Reuters via BOE Report)",
+   "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
   },
   {
-   "title": "US Commercial Crude Inventories Unexpectedly Rebound Last Week (Longbridge)",
-   "url": "https://longbridge.com/en/news/309621544"
+   "title": "Oil Futures Drop on Weekly US Inventory Build (DTN)",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/30/oil-futures-drop-weekly-u-s-build"
   },
   {
    "title": "Singapore Oil Product Inventories Hit Highest Level in Over Six Months (Reuters via Baird Maritime)",
