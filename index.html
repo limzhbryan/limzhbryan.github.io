@@ -1031,7 +1031,7 @@ function upcoming(max) {
     .filter(e => !seen.has(e.series) && seen.add(e.series)).slice(0, max);
 }
 function renderCalendar() {
-  const now = new Date(), main = upcoming(14), home = upcoming(3);
+  const now = new Date(), main = upcoming(40), home = upcoming(3);
   if (main.length) {
     $("kd-list").innerHTML = main.map(e => `<div class="kd-row"><div class="kd-when"><span class="kd-cd">${esc(countdown(e, now))}</span><span class="kd-date">${esc(whenText(e))}</span></div>
       <div class="kd-what"><h3>${esc(e.title)}</h3><p>${esc(e.why)}</p><span class="kd-note">${e.note ? esc(e.note) + " · " : ""}${safeUrl(e.url) ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.source)}</a>` : esc(e.source || "")}</span></div></div>`).join("");
